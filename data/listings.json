@@ -1,7 +1,391 @@
 {
-  "updated": "2026-12-11",
-  "count": 494,
+  "updated": "2026-12-12",
+  "count": 501,
   "listings": [
+    {
+      "id": "https://ensien.in/pages/ensien-influencer-program",
+      "title": "ENSIEN Influencer Program | Collaborate with Us in India",
+      "description": "Join the ENSIEN Influencer Program. Food and lifestyle creators across India can collaborate on air fryer content and grow with a smart appliance brand.",
+      "url": "https://ensien.in/pages/ensien-influencer-program",
+      "hostname": "ensien.in",
+      "source": "Website",
+      "niches": [
+        "Food",
+        "Lifestyle"
+      ],
+      "platforms": [
+        "Any"
+      ],
+      "pay": "Not stated",
+      "minFollowers": null,
+      "languages": [],
+      "published": null,
+      "firstSeen": "2026-12-12"
+    },
+    {
+      "id": "https://www.fluenceur.com/en/guide/contact-influencers",
+      "title": "How do you reach out to influencers for a collaboration? | Fluenceur",
+      "description": "On tone, write the way the creator talks to their audience: first name and plain sentences for an Instagram or TikTok creator, a more formal note for an expert (a doctor, a chef, a journalist) or a manager. Which influencer outreach email template fits your collaboration? The message changes with what you offer: free product, a commission or a fee. Here is one template per case, to adapt to your b",
+      "url": "https://www.fluenceur.com/en/guide/contact-influencers",
+      "hostname": "fluenceur.com",
+      "source": "Website",
+      "niches": [
+        "General"
+      ],
+      "platforms": [
+        "Instagram"
+      ],
+      "pay": "Paid + barter",
+      "minFollowers": null,
+      "languages": [],
+      "published": null,
+      "firstSeen": "2026-12-12"
+    },
+    {
+      "id": "https://collabstr.com/help/place-an-order-with-an-influencer",
+      "title": "Place an order with an influencer | Collabstr Help Center",
+      "description": "Place an order with an influencer | Collabstr Help Center Collabstr logo Features Search CreatorsVetted marketplace of 1.4m+ creators Creator Chat & ManagementManage deliverables and communication Performance TrackingReal-time reach and ROI dashboards Campaign Briefs & OutreachSend branded briefs at scale Secure Global PaymentsEscrow + tax forms handled for you Team WorkspaceInvite team members an",
+      "url": "https://collabstr.com/help/place-an-order-with-an-influencer",
+      "hostname": "collabstr.com",
+      "source": "Website",
+      "niches": [
+        "General"
+      ],
+      "platforms": [
+        "Any"
+      ],
+      "pay": "Paid + barter",
+      "minFollowers": null,
+      "languages": [],
+      "published": null,
+      "firstSeen": "2026-12-12"
+    },
+    {
+      "id": "https://www.thecreatorpool.de/ratgeber/instagram-collab-beitrag",
+      "title": "Instagram-Collab-Beitrag mit Influencern: Anleitung",
+      "description": "Bei der Zahl der Mitwirkenden lohnt ein Blick aufs Datum: Als Meta die Funktion im August 2023 ausbaute, hieß es noch „bis zu drei\" eingeladene Konten. Die aktuelle Entwickler-Dokumentation nennt bis zu fünf. Für eine Kooperation zwischen einer Marke und einem Creator spielt die Obergrenze aber praktisch keine Rolle. Collab-Beitrag, normaler Creator-Post oder Partnership Ad: was passt wann? [...] ",
+      "url": "https://www.thecreatorpool.de/ratgeber/instagram-collab-beitrag",
+      "hostname": "thecreatorpool.de",
+      "source": "Website",
+      "niches": [
+        "General"
+      ],
+      "platforms": [
+        "Instagram"
+      ],
+      "pay": "Not stated",
+      "minFollowers": null,
+      "languages": [],
+      "published": null,
+      "firstSeen": "2026-12-12"
+    },
+    {
+      "id": "https://www.instagram.com/reel/Df9OypEAe15",
+      "title": "✨ Are you a creator or influencer looking for paid brand ...",
+      "description": "CREATORS, LET'S COLLABORATE! We're looking for talented content creators across India for exciting PAID BRAND COLLABORATIONS! Any location across India",
+      "url": "https://www.instagram.com/reel/Df9OypEAe15",
+      "hostname": "instagram.com",
+      "source": "Instagram",
+      "niches": [
+        "General"
+      ],
+      "platforms": [
+        "Any"
+      ],
+      "pay": "Paid",
+      "minFollowers": null,
+      "languages": [],
+      "published": null,
+      "firstSeen": "2026-12-12"
+    },
+    {
+      "id": "https://www.facebook.com/srk4fun/posts/im-open-to-collaboration-brands-think-we-could-create-something-together-dm-me-c/10244238853448622",
+      "title": "Indian Content Creator 2.1M Views: Open for Brand ...",
+      "description": "everyone! We're looking for a creator based in Bangalore for a collaboration on a barter basis. DM if interested! Paid collaboration, Barter, Reimbursement, PR",
+      "url": "https://www.facebook.com/srk4fun/posts/im-open-to-collaboration-brands-think-we-could-create-something-together-dm-me-c/10244238853448622",
+      "hostname": "facebook.com",
+      "source": "Facebook",
+      "niches": [
+        "General"
+      ],
+      "platforms": [
+        "Any"
+      ],
+      "pay": "Paid + barter",
+      "minFollowers": null,
+      "languages": [],
+      "published": null,
+      "firstSeen": "2026-12-12"
+    },
+    {
+      "id": "https://www.hypee.co.in/micro-influencers-india",
+      "title": "Micro Influencers in India (10K–50K Followers): Find & Hire",
+      "description": "Micro influencers in India 500 micro influencers on Hypee with live Instagram stats. Post a free campaign and the ones who fit apply to you. 0% commission. Find micro influencers free → A micro influencer is an Instagram creator with 10,000 to 50,000 followers. They are big enough to reach a real audience in their niche and still small enough to reply to brands themselves, without a manager or age",
+      "url": "https://www.hypee.co.in/micro-influencers-india",
+      "hostname": "hypee.co.in",
+      "source": "Website",
+      "niches": [
+        "General"
+      ],
+      "platforms": [
+        "Instagram"
+      ],
+      "pay": "Paid + barter",
+      "minFollowers": 50000,
+      "languages": [],
+      "published": null,
+      "firstSeen": "2026-12-12"
+    },
+    {
+      "id": "https://www.kudozz.in/blog/influencer-discovery-for-d2c-brands",
+      "title": "How D2C Brands Can Find the Right Influencers | Kudozz",
+      "description": "In Kudozz Discovery you can narrow Indian Instagram creators by niche, state, city and language, sort by average views or engagement, and save each campaign's candidates into its own list before checking price and audience fit. Explore Kudozz Discovery (opens in a new tab) Plan codes and links before you pick creators",
+      "url": "https://www.kudozz.in/blog/influencer-discovery-for-d2c-brands",
+      "hostname": "kudozz.in",
+      "source": "Website",
+      "niches": [
+        "General"
+      ],
+      "platforms": [
+        "Instagram"
+      ],
+      "pay": "Paid",
+      "minFollowers": null,
+      "languages": [],
+      "published": null,
+      "firstSeen": "2026-12-12"
+    },
+    {
+      "id": "https://digitalplannet.in/best-influencer-marketing-company-in-mumbai",
+      "title": "Influencer Marketing Company in Mumbai | Digital Plannet",
+      "description": "Looking for an influencer marketing company in Mumbai that can help your brand connect with the right creators, reach relevant audiences and build campaigns around measurable marketing objectives? Digital Planet is an influencer marketing agency serving brands across Mumbai, Maharashtra and India. As a leading Influencer Marketing Company in India, we help brands connect with relevant creators and",
+      "url": "https://digitalplannet.in/best-influencer-marketing-company-in-mumbai",
+      "hostname": "digitalplannet.in",
+      "source": "Website",
+      "niches": [
+        "General"
+      ],
+      "platforms": [
+        "Any"
+      ],
+      "pay": "Not stated",
+      "minFollowers": null,
+      "languages": [],
+      "published": null,
+      "firstSeen": "2026-12-12"
+    },
+    {
+      "id": "https://medium.com/@adarsh_83892/types-of-influencers-creator-tiers-explained-for-indian-brands-32d2b3ca2e6f",
+      "title": "Medium",
+      "description": "Types of influencers: creator tiers explained for Indian brands Adarsh Pandey The short answer The four main types of influencers are grouped by follower count: nano influencers (1,000 to 10,000 followers), micro influencers (10,000 to 100,000), macro influencers (100,000 to 1 million) and mega influencers (over 1 million). Smaller creators usually have closer, more engaged audiences; bigger creat",
+      "url": "https://medium.com/@adarsh_83892/types-of-influencers-creator-tiers-explained-for-indian-brands-32d2b3ca2e6f",
+      "hostname": "medium.com",
+      "source": "Website",
+      "niches": [
+        "General"
+      ],
+      "platforms": [
+        "Any"
+      ],
+      "pay": "Paid",
+      "minFollowers": 10000,
+      "languages": [],
+      "published": null,
+      "firstSeen": "2026-12-12"
+    },
+    {
+      "id": "https://www.campaignindia.in/article/continuum-media-expands-india-operations-with-ai-led-influencer-marketing/4c65vtrvbz2d6rs39dbv41tsm4",
+      "title": "Continuum Media expands India operations with AI-led influencer marketing | Campaign India",
+      "description": "Share article on Facebook Share article on LinkedIn Continuum Media is expanding its presence in India under the leadership of Joy Shrivastava, country head – India, introducing its AI-powered, performance-based influencer marketing platform, Raise, to more brands in the market. The expansion comes as businesses increasingly seek greater accountability and measurable returns from influencer market",
+      "url": "https://www.campaignindia.in/article/continuum-media-expands-india-operations-with-ai-led-influencer-marketing/4c65vtrvbz2d6rs39dbv41tsm4",
+      "hostname": "campaignindia.in",
+      "source": "Website",
+      "niches": [
+        "General"
+      ],
+      "platforms": [
+        "LinkedIn"
+      ],
+      "pay": "Not stated",
+      "minFollowers": null,
+      "languages": [],
+      "published": null,
+      "firstSeen": "2026-12-12"
+    },
+    {
+      "id": "https://talentedcommunity.com/blogs/how-indian-ugc-creators-can-find-paid-brand-collaboration-opportunities",
+      "title": "How Indian UGC Creators Can Find Paid Brand Collaboration Opportunities",
+      "description": "A useful habit is to check opportunities regularly rather than creating a profile and forgetting about it. Brands may look for creators based on their location, content category, language or ability to deliver a particular video format. A beauty creator in Mumbai, for example, might be suitable for a skincare campaign, while someone in Jaipur who films food content could be a good fit for a restau",
+      "url": "https://talentedcommunity.com/blogs/how-indian-ugc-creators-can-find-paid-brand-collaboration-opportunities",
+      "hostname": "talentedcommunity.com",
+      "source": "Website",
+      "niches": [
+        "Beauty",
+        "Food"
+      ],
+      "platforms": [
+        "UGC"
+      ],
+      "pay": "Paid + barter",
+      "minFollowers": 300,
+      "languages": [],
+      "published": null,
+      "firstSeen": "2026-12-12"
+    },
+    {
+      "id": "https://www.instagram.com/reel/DgxBoFwzYJ5",
+      "title": "Dear Brands, let's grow together! 🤝✨ . I' ...",
+      "description": "✨ Brands, let's connect! Open to barter collaborations. Indian content creator, Delhi influencer, beauty & lifestyle creator, brand collaborations, barter",
+      "url": "https://www.instagram.com/reel/DgxBoFwzYJ5",
+      "hostname": "instagram.com",
+      "source": "Instagram",
+      "niches": [
+        "Beauty",
+        "Lifestyle"
+      ],
+      "platforms": [
+        "Any"
+      ],
+      "pay": "Barter",
+      "minFollowers": null,
+      "languages": [],
+      "published": null,
+      "firstSeen": "2026-12-12"
+    },
+    {
+      "id": "https://www.instagram.com/reel/DgwcSGtTJou",
+      "title": "Comment ur fav emoji for 🔗 ( barter collab for creators, ugc ...",
+      "description": "For small creators and influencers, getting collaborations from brands can be difficult, but we are here to help you with that! Just follow @kitz_boutique",
+      "url": "https://www.instagram.com/reel/DgwcSGtTJou",
+      "hostname": "instagram.com",
+      "source": "Instagram",
+      "niches": [
+        "General"
+      ],
+      "platforms": [
+        "UGC"
+      ],
+      "pay": "Barter",
+      "minFollowers": null,
+      "languages": [],
+      "published": null,
+      "firstSeen": "2026-12-12"
+    },
+    {
+      "id": "https://www.instagram.com/reel/Dgr_G4oSnoc",
+      "title": "Calling all fashion creators! ✨👀 Got a passion for ...",
+      "description": "DM us to collaborate. Your next fashion collab starts here! Fashion Creators, Influencer Collaboration, Fashion Influencers, Brand Collaboration, Content",
+      "url": "https://www.instagram.com/reel/Dgr_G4oSnoc",
+      "hostname": "instagram.com",
+      "source": "Instagram",
+      "niches": [
+        "Fashion"
+      ],
+      "platforms": [
+        "Any"
+      ],
+      "pay": "Not stated",
+      "minFollowers": null,
+      "languages": [],
+      "published": null,
+      "firstSeen": "2026-12-12"
+    },
+    {
+      "id": "https://www.linkedin.com/posts/sanjeev-k-146706272_paid-creator-collaboration-alert-pan-activity-7527759277692858368-O60N",
+      "title": "🚨 PAID CREATOR COLLABORATION ALERT | PAN INDIA 🚨 Attention Content Creators & Influencers! 📢 Brand Loop Media is rolling out an exclusive influencer marketing campaign for BLACKWHIP 🛡️ — an… | Sanjeev K. | 10 comments",
+      "description": "🚨 PAID CREATOR COLLABORATION ALERT | PAN INDIA 🚨 Attention Content Creators & Influencers! 📢 Brand Loop Media is rolling out an exclusive influencer marketing campaign for BLACKWHIP 🛡️ — an advanced Parental Control & Digital Safety App! We are looking for creators who produce engaging, high-retention content that resonates with modern families, tech enthusiasts, and digital audiences across I",
+      "url": "https://www.linkedin.com/posts/sanjeev-k-146706272_paid-creator-collaboration-alert-pan-activity-7527759277692858368-O60N",
+      "hostname": "linkedin.com",
+      "source": "LinkedIn",
+      "niches": [
+        "Tech"
+      ],
+      "platforms": [
+        "Any"
+      ],
+      "pay": "Paid",
+      "minFollowers": 100000,
+      "languages": [],
+      "published": null,
+      "firstSeen": "2026-12-12"
+    },
+    {
+      "id": "https://www.facebook.com/100083068969881/posts/day-20i-asked-chat-gpt-to-get-me-brands-that-are-looking-for-creators-to-collabo/1157734177005537",
+      "title": "Humble tech on Facebook: \"DAY 20: I asked chat GPT to get me brands that are looking for creators to collaborate with and this…\"",
+      "description": "Research up to 100 legitimate technology brands currently accepting creator partnerships, influencer collaborations, affiliate applications, or brand ambassador applications. Target industries: - Smartphones, electronics, and gadgets. - Audio, cameras, and content creation equipment. - AI tools, software, and mobile applications. - VPNs, cybersecurity, and eSIM providers. - Web hosting, laptops, a",
+      "url": "https://www.facebook.com/100083068969881/posts/day-20i-asked-chat-gpt-to-get-me-brands-that-are-looking-for-creators-to-collabo/1157734177005537",
+      "hostname": "facebook.com",
+      "source": "Facebook",
+      "niches": [
+        "Tech"
+      ],
+      "platforms": [
+        "Any"
+      ],
+      "pay": "Paid + barter",
+      "minFollowers": null,
+      "languages": [],
+      "published": null,
+      "firstSeen": "2026-12-12"
+    },
+    {
+      "id": "https://www.facebook.com/groups/738989703954691/posts/1590633502123636",
+      "title": "Rishi Bawankule on Facebook: \"A tech brand is looking for a UGC creator to film a short demo video for an AI receptionist product.…\"",
+      "description": "Rishi Bawankule on Facebook: \"A tech brand is looking for a UGC creator to film a short demo video for an AI receptionist product.…\" A tech brand is looking for a UGC creator to film a short demo video for an AI receptionist product. You’ll be on camera tying together a provided script and screen recordings. Pay is $200–$300, with potential for ongoing work 😊 Comment \"Elev8or\" to get the apply li",
+      "url": "https://www.facebook.com/groups/738989703954691/posts/1590633502123636",
+      "hostname": "facebook.com",
+      "source": "Facebook",
+      "niches": [
+        "Tech"
+      ],
+      "platforms": [
+        "UGC"
+      ],
+      "pay": "Not stated",
+      "minFollowers": 21800,
+      "languages": [],
+      "published": null,
+      "firstSeen": "2026-12-12"
+    },
+    {
+      "id": "https://www.linkedin.com/posts/maanika-dhawan-3761a1389_urgent-creator-requirement-paid-campaign-activity-7534626224208334848-DflU",
+      "title": "🚨 URGENT CREATOR REQUIREMENT – PAID CAMPAIGN We are urgently looking for 50+ South Indian Creators for an upcoming Pears Campaign. Requirements: * Brand: Pears * Location: South India * Creators… | maanika dhawan",
+      "description": "🚨 URGENT CREATOR REQUIREMENT – PAID CAMPAIGN We are urgently looking for 50+ South Indian Creators for an upcoming Pears Campaign. Requirements: Brand: Pears Location: South India Creators Required: 50+ Platform: Instagram and YT Budget: Profile-based commercials (negotiable as per creator profile) Interested agencies and creator managers, please connect on 7838482225 Urgent Requirement – Let’s C",
+      "url": "https://www.linkedin.com/posts/maanika-dhawan-3761a1389_urgent-creator-requirement-paid-campaign-activity-7534626224208334848-DflU",
+      "hostname": "linkedin.com",
+      "source": "LinkedIn",
+      "niches": [
+        "General"
+      ],
+      "platforms": [
+        "Instagram"
+      ],
+      "pay": "Paid",
+      "minFollowers": null,
+      "languages": [],
+      "published": null,
+      "firstSeen": "2026-12-12"
+    },
+    {
+      "id": "https://www.facebook.com/100089823559492/videos/from-making-tech-videos-to-becoming-one-of-indias-fastest-growing-creators-meet/1867256790982794",
+      "title": "startups media on Facebook: \"From making tech videos to becoming one of India's fastest-growing creators! Meet Shreemani Tripathi…\"",
+      "description": "startups media on Facebook: \"From making tech videos to becoming one of India's fastest-growing creators! Meet Shreemani Tripathi…\" From making tech videos to becoming one of India's fastest-growing creators! Meet Shreemani Tripathi, who secured the No. 2 spot on YouTube India's 2026 creator-growth list, ranking just behind MrBeast. Known for her short, storytelling-style gadget videos, she makes ",
+      "url": "https://www.facebook.com/100089823559492/videos/from-making-tech-videos-to-becoming-one-of-indias-fastest-growing-creators-meet/1867256790982794",
+      "hostname": "facebook.com",
+      "source": "Facebook",
+      "niches": [
+        "Tech",
+        "Travel"
+      ],
+      "platforms": [
+        "YouTube"
+      ],
+      "pay": "Paid",
+      "minFollowers": null,
+      "languages": [],
+      "published": null,
+      "firstSeen": "2026-12-12"
+    },
     {
       "id": "https://www.grynow.in/blog/how-brands-collaborate-with-beauty-influencers-in-india-formats-and-steps.html",
       "title": "How Brands Collaborate With Beauty Influencers in India: Formats and Steps",
@@ -351,12 +735,16 @@
     {
       "id": "https://www.facebook.com/FOODIEKASHIF/videos/-brands-agencies-lets-collaborate-your-next-brand-campaign-starts-herelooking-fo/1458767162897075",
       "title": "Foodiekashif on Facebook: \"🚀 BRANDS & AGENCIES, LET’S COLLABORATE! 🇮🇳 Your Next Brand Campaign Starts Here! Looking for a conte…\"",
-      "description": "Foodiekashif on Facebook: \"🚀 BRANDS & AGENCIES, LET’S COLLABORATE! 🇮🇳 Your Next Brand Campaign Starts Here! Looking for a conte…\" 🚀 BRANDS & AGENCIES, LET’S COLLABORATE! 🇮🇳 Your Next Brand Campaign Starts Here! Looking for a content creator to promote your brand across India? 📍 Mumbai-Based | Pan-India Collaborations 🎥 Professional Reels & Brand Shoots 📲 Multi-Platform Digital Promotions ",
+      "description": "📩 For Paid Collaborations & Campaign Enquiries, DM Mumbai Food Blogger | Travel • Lifestyle • Tech • Fashion SEO Keywords: Pan India Influencer, Hire Influencer India, Brand Collaboration India, Mumbai Content Creator, Influencer Marketing Agency, Paid Brand Collaboration, Instagram Brand Promotion, Food Influencer India, Lifestyle Influencer, Travel Creator, Digital Brand Campaigns, PR Agency Co",
       "url": "https://www.facebook.com/FOODIEKASHIF/videos/-brands-agencies-lets-collaborate-your-next-brand-campaign-starts-herelooking-fo/1458767162897075",
       "hostname": "facebook.com",
       "source": "Facebook",
       "niches": [
-        "Food"
+        "Fashion",
+        "Food",
+        "Tech",
+        "Travel",
+        "Lifestyle"
       ],
       "platforms": [
         "Instagram"
@@ -541,7 +929,7 @@
     {
       "id": "https://mydigitalsevak.in/blog/how-much-pay-ugc-creators-india",
       "title": "How Much to Pay UGC Creators in India (2026 Rates)",
-      "description": "Beginner (thin portfolio, few brand jobs),₹500 – ₹5,000,Phone-shot video from your script, 1 revision, organic use Mid-level (solid portfolio, some brand work),₹5,000 – ₹15,000,Better lighting and audio, light scripting help, cleaner edit Experienced (can show ad results),₹15,000 – ₹50,000,Writes the hooks, delivers ad-ready cuts, knows Meta ad formats [...] Paid usage. The brand runs it as an ad ",
+      "description": "Beginner (thin portfolio, few brand jobs),₹500 – ₹5,000,Phone-shot video from your script, 1 revision, organic use Mid-level (solid portfolio, some brand work),₹5,000 – ₹15,000,Better lighting and audio, light scripting help, cleaner edit Experienced (can show ad results),₹15,000 – ₹50,000,Writes the hooks, delivers ad-ready cuts, knows Meta ad formats",
       "url": "https://mydigitalsevak.in/blog/how-much-pay-ugc-creators-india",
       "hostname": "mydigitalsevak.in",
       "source": "Website",
@@ -689,6 +1077,25 @@
       "languages": [],
       "published": null,
       "firstSeen": "2026-12-10"
+    },
+    {
+      "id": "https://www.instagram.com/reel/Dgy6ddfRd7R",
+      "title": "Subhashree Karmakar on Instagram: \"Hey guysss! 🎀✨ December PR & collaboration forms are finally here! 💌 And guess what? Some amazing br…\"",
+      "description": "If you’re a content creator waiting for PR opportunities, paid collaborations or brand campaigns, this is your sign to stay active and keep applying. ❤️ Remember, consistency is the key! You never know which application can turn into your next big opportunity. 🫶🏻 Save this post & share it with your creator friends! 💗 [...] PRCollaboration #DecemberPR #PRForms #BrandCollaborations #ContentCreato",
+      "url": "https://www.instagram.com/reel/Dgy6ddfRd7R",
+      "hostname": "instagram.com",
+      "source": "Instagram",
+      "niches": [
+        "Travel"
+      ],
+      "platforms": [
+        "Instagram"
+      ],
+      "pay": "Paid",
+      "minFollowers": null,
+      "languages": [],
+      "published": "2026-12-10",
+      "firstSeen": "2026-12-12"
     },
     {
       "id": "https://www.talentedcommunity.com/blogs/influencer-marketing-rules-in-india-2026-asci-disclosure-contracts-usage-rights-tds-and-gst-explained-for-brands",
@@ -1023,25 +1430,6 @@
       "firstSeen": "2026-12-09"
     },
     {
-      "id": "https://www.instagram.com/reel/DgaHET8IVtT",
-      "title": "All the growing fashion brands hi! My name is Mishti and I ...",
-      "description": "BRAND COLLAB? MOST WELCOME YOU'RE AT THE RIGHT PLACE! @ninjasmodels @zara @adidasindia @pumaindia @vogueindia @urbanic.official @bewakoofofficial @newme.asia",
-      "url": "https://www.instagram.com/reel/DgaHET8IVtT",
-      "hostname": "instagram.com",
-      "source": "Instagram",
-      "niches": [
-        "Fashion"
-      ],
-      "platforms": [
-        "Any"
-      ],
-      "pay": "Not stated",
-      "minFollowers": null,
-      "languages": [],
-      "published": null,
-      "firstSeen": "2026-12-09"
-    },
-    {
       "id": "https://www.instagram.com/p/Df0BXToBSGH",
       "title": "Qolab l Creators-Brands Marketplace India on Instagram: \"Brand deal contracts in India: 39.3% of brands now send creator contracts through legal review. That…\"",
       "description": "Five lines to find before you sign: 1. What you deliver, and by which date. 2. How many rounds of edits. 3. Where the brand can reuse your content, and for how long. 4. Which competitors you cannot work with, and until when. 5. When you get paid. [...] If a line is missing, ask for it in writing. On Qolab the brief, the price and the agreement sit in one deal thread. Which line do you check first?",
@@ -1078,6 +1466,25 @@
       "languages": [],
       "published": null,
       "firstSeen": "2026-12-09"
+    },
+    {
+      "id": "https://usesnippet.app/pr-emails/lists/influencer-pr-emails",
+      "title": "Influencer PR Email List: Creator Pitch Contacts",
+      "description": "Read sourceNovember 14, 2026 BTArtbox Nailsinfluencer@btartboxnails.com Ambassador Program applications by email, as an alternative to the 2-minute form > 2️⃣ Or Email Us : 📩 influencer@btartboxnails.com Read sourceDecember 9, 2026 BURGAcollab@burga.com content creator pitches; listed under Content Creators and as the partnering contact on the official collaborations page > Interested in partneri",
+      "url": "https://usesnippet.app/pr-emails/lists/influencer-pr-emails",
+      "hostname": "usesnippet.app",
+      "source": "Website",
+      "niches": [
+        "General"
+      ],
+      "platforms": [
+        "Any"
+      ],
+      "pay": "Not stated",
+      "minFollowers": null,
+      "languages": [],
+      "published": "2026-12-09",
+      "firstSeen": "2026-12-12"
     },
     {
       "id": "https://www.instagram.com/reel/DgsYTU1NAEU",
@@ -1216,7 +1623,7 @@
     {
       "id": "https://www.instagram.com/popular/local-influencer-collaborations",
       "title": "local influencer collaborations",
-      "description": "Letssss Go 🚀 . . [Barter collaborations, support brands, local brands, Indian, shop local, small buisness, trending reels, follow for follow, hit me up, awareness, influencer job, content creator] #collaborations #indianbuisness #supportsmallbusiness #indianbrands Plays: 32982 Hashtags: #collaborations #indianbuisness #supportsmallbusiness #indianbrands @oridemasi Mi primer evento como influencer",
+      "description": "In India, ISB–Hashfame reports non-metro creators made up 66% of the creator base in 2025, and nano and micro creators account for over 80% of that ecosystem ².\\n\\nCollaboration works best as a partnership. Provide a brief with event details, one call-to-action, and content angles, then let the creator adapt it. Common deals include free product, ₹500 to ₹25,000 per post depending on size, and cle",
       "url": "https://www.instagram.com/popular/local-influencer-collaborations",
       "hostname": "instagram.com",
       "source": "Instagram",
@@ -1224,7 +1631,7 @@
         "General"
       ],
       "platforms": [
-        "Instagram"
+        "Any"
       ],
       "pay": "Paid + barter",
       "minFollowers": null,
@@ -1271,25 +1678,6 @@
       "firstSeen": "2026-12-08"
     },
     {
-      "id": "https://www.instagram.com/reel/DgXNUW8yEka",
-      "title": "Comment for links 🔗 . content creator essentials, influencer ...",
-      "description": "... India, tech brands India, brands looking for creators, creators for brand collaboration ... A useful gadget for every content creator! ❤️ Want a",
-      "url": "https://www.instagram.com/reel/DgXNUW8yEka",
-      "hostname": "instagram.com",
-      "source": "Instagram",
-      "niches": [
-        "Tech"
-      ],
-      "platforms": [
-        "Any"
-      ],
-      "pay": "Not stated",
-      "minFollowers": null,
-      "languages": [],
-      "published": null,
-      "firstSeen": "2026-12-08"
-    },
-    {
       "id": "https://www.instagram.com/p/DgsJhc5g3xU",
       "title": "Swiss School of Beauty official on Instagram: \"📢 CALLING ALL INDIAN INFLUENCERS & CONTENT CREATORS! Your creativity. Your influence. Our global bea…\"",
       "description": "Swiss School of Beauty official on Instagram: \"📢 CALLING ALL INDIAN INFLUENCERS & CONTENT CREATORS! Your creativity. Your influence. Our global bea…\" 📢 CALLING ALL INDIAN INFLUENCERS & CONTENT CREATORS! Your creativity. Your influence. Our global beauty brand. ✨ Swiss School of Beauty is inviting passionate influencers, digital creators and UGC creators from across India for exciting PAID COLLAB",
@@ -1310,6 +1698,45 @@
       "firstSeen": "2026-12-11"
     },
     {
+      "id": "https://usesnippet.app/pr-emails/timebai",
+      "title": "TimeBai Influencer Collab Email: collab@timebai.com",
+      "description": "Snippet finds the right contact, writes your pitch in your voice and sends it from your own Gmail. It follows up when a brand goes quiet. Where you post most InstagramTikTokYouTube Your handleFind brands that fit me Plans are paid from day one. Cancel any time in billing settings. How to get on the TimeBai PR list Official creator programs TimeBai Influencer Collab Type influencer Requirements You",
+      "url": "https://usesnippet.app/pr-emails/timebai",
+      "hostname": "usesnippet.app",
+      "source": "Website",
+      "niches": [
+        "General"
+      ],
+      "platforms": [
+        "Instagram",
+        "YouTube"
+      ],
+      "pay": "Paid + barter",
+      "minFollowers": 2000,
+      "languages": [],
+      "published": "2026-12-08",
+      "firstSeen": "2026-12-12"
+    },
+    {
+      "id": "https://www.instagram.com/reel/DgsVQHDStZj",
+      "title": "GADGET WINGS on Instagram: \"📱 Bloggers, creators, and aspiring influencers — looking for an affordable iPhone upgrade? Here’s yo…\"",
+      "description": "Why wait? Visit Gadget Wings and explore the latest deals on Apple and Android smartphones. 📍 5/18, Subhash Nagar, New Delhi – 110027 (Near Cambridge Foundation School) 📞 8826220509 | 8076385860 GadgetWings #iPhone15Pro #iPhone14Pro #iPhoneDeals #iPhoneForCreators [Image: Video by GADGET WINGS on December 08, 2026. May be an image of phone, screen and text.] Author: @gadgetwingsofficial (GADGET ",
+      "url": "https://www.instagram.com/reel/DgsVQHDStZj",
+      "hostname": "instagram.com",
+      "source": "Instagram",
+      "niches": [
+        "Tech"
+      ],
+      "platforms": [
+        "Instagram"
+      ],
+      "pay": "Paid",
+      "minFollowers": null,
+      "languages": [],
+      "published": "2026-12-08",
+      "firstSeen": "2026-12-12"
+    },
+    {
       "id": "https://www.instagram.com/reel/DgpqRbaMaV7",
       "title": "Sukh Kaur Gill on Instagram: \"🌿 EARTH RHYTHM DECEMBER COLLAB FORM ✨ Another collaboration opportunity for Indian creators! 💚 Brand…\"",
       "description": "Sukh Kaur Gill on Instagram: \"🌿 EARTH RHYTHM DECEMBER COLLAB FORM ✨ Another collaboration opportunity for Indian creators! 💚 Brand…\" 🌿 EARTH RHYTHM DECEMBER COLLAB FORM ✨ Another collaboration opportunity for Indian creators! 💚 Brand: Earth Rhythm 👥 Follower criteria: No minimum followers required! Beginners and growing creators, this is your chance to apply. ❤️ How to get the form: 1️⃣ Follo",
@@ -1327,25 +1754,6 @@
       "languages": [],
       "published": "2026-12-07",
       "firstSeen": "2026-12-08"
-    },
-    {
-      "id": "https://www.instagram.com/reel/Dgotl6BtpF5",
-      "title": "Dot & key Collaboration forms Dec'26 ✨ @dotandkey. ...",
-      "description": "Collab Forms through my profile for DAILY PR forms, paid collaborations and barter opportunities for Nano, Micro, Macro and creators of ALL sizes.",
-      "url": "https://www.instagram.com/reel/Dgotl6BtpF5",
-      "hostname": "instagram.com",
-      "source": "Instagram",
-      "niches": [
-        "General"
-      ],
-      "platforms": [
-        "Any"
-      ],
-      "pay": "Paid + barter",
-      "minFollowers": null,
-      "languages": [],
-      "published": null,
-      "firstSeen": "2026-12-07"
     },
     {
       "id": "https://mitssolution.com/blog/social-media-influencer-marketing-india-plan-measure",
@@ -1406,8 +1814,8 @@
     },
     {
       "id": "https://www.facebook.com/groups/288321205638554/posts/1861651108305548",
-      "title": "📢 Creators wanted! Hiring micro & nano influencers for ...",
-      "description": "Creators wanted! Hiring micro & nano influencers for social media posts and Reels. -Good, competitive pay for every deliverable -Bonus for every creator you",
+      "title": "Pranjal Ranadive on Facebook: \"📢 Creators wanted! Hiring micro & nano influencers for social media posts and Reels. -Good, competit…\"",
+      "description": "Pranjal Ranadive on Facebook: \"📢 Creators wanted! Hiring micro & nano influencers for social media posts and Reels. -Good, competit…\" 📢 Creators wanted! Hiring micro & nano influencers for social media posts and Reels. Good, competitive pay for every deliverable Bonus for every creator you refer to the project Scope for long-term collaboration Interested? Fill the form below to apply. Author: Pr",
       "url": "https://www.facebook.com/groups/288321205638554/posts/1861651108305548",
       "hostname": "facebook.com",
       "source": "Facebook",
@@ -1479,6 +1887,44 @@
       "languages": [],
       "published": "2026-12-07",
       "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "https://www.instagram.com/reel/DgrBD68B4eC",
+      "title": "Ayushi Ranjana on Instagram: \"Comment your name for Several Brand Collaboration forms. ❤️❤️😍😍 . . #influencer #contentcreator #col…\"",
+      "description": "Ayushi Ranjana on Instagram: \"Comment your name for Several Brand Collaboration forms. ❤️❤️😍😍 . . #influencer #contentcreator #col…\" Comment your name for Several Brand Collaboration forms. ❤️❤️😍😍 . . influencer #contentcreator #collab #paidcollaboration #collaborations [Image: Video by Ayushi Ranjana on December 07, 2026. May be a selfie of one or more people, poster, magazine and text.] Auth",
+      "url": "https://www.instagram.com/reel/DgrBD68B4eC",
+      "hostname": "instagram.com",
+      "source": "Instagram",
+      "niches": [
+        "General"
+      ],
+      "platforms": [
+        "Instagram"
+      ],
+      "pay": "Not stated",
+      "minFollowers": null,
+      "languages": [],
+      "published": "2026-12-07",
+      "firstSeen": "2026-12-12"
+    },
+    {
+      "id": "https://www.instagram.com/reel/Dgotl6BtpF5",
+      "title": "Mahima Maurya | Ayodhya Beauty Creator & Editor 🦋 on Instagram: \"Comment \"D\" for forms link 🔗 | Dot & key Collaboration forms Dec'26 ✨ @dotandkey.skincare . . #dotan…\"",
+      "description": "Mahima Maurya | Ayodhya Beauty Creator & Editor 🦋 on Instagram: \"Comment \"D\" for forms link 🔗 | Dot & key Collaboration forms Dec'26 ✨ @dotandkey.skincare . . #dotan…\" Comment \"D\" for forms link 🔗 | Dot & key Collaboration forms Dec'26 ✨ @dotandkey.skincare . . dotandkeyskincare #collaboration #ayodhya #influencer #mahimamaurya02 . . [...] Collaboration, Brand Collaboration, promotion, paid pro",
+      "url": "https://www.instagram.com/reel/Dgotl6BtpF5",
+      "hostname": "instagram.com",
+      "source": "Instagram",
+      "niches": [
+        "Beauty"
+      ],
+      "platforms": [
+        "Instagram"
+      ],
+      "pay": "Paid + barter",
+      "minFollowers": null,
+      "languages": [],
+      "published": "2026-12-06",
+      "firstSeen": "2026-12-07"
     },
     {
       "id": "https://ownstreet.in/blog/work-with-me-digital-products-india-2026-guide",
@@ -1675,7 +2121,7 @@
     {
       "id": "https://www.instagram.com/p/DgWmfA7OvvY",
       "title": "Qolab l Creators-Brands Marketplace India on Instagram: \"Brand deals in India: over half of all influencer campaigns come from just three categories. FMCG, e…\"",
-      "description": "Qolab l Creators-Brands Marketplace India on Instagram: \"Brand deals in India: over half of all influencer campaigns come from just three categories. FMCG, e…\" Brand deals in India: over half of all influencer campaigns come from just three categories. FMCG, e-commerce, and banking, finance and insurance (BFSI), according to a 2026 report from SRITNE at ISB and Hashfame. So if your niche is food, ",
+      "description": "Qolab l Creators-Brands Marketplace India on Instagram: \"Brand deals in India: over half of all influencer campaigns come from just three categories. FMCG, e…\" Brand deals in India: over half of all influencer campaigns come from just three categories. FMCG, e-commerce, and banking, finance and insurance (BFSI), according to a 2026 report from SRITNE at ISB and Hashfame. So if your niche is food,",
       "url": "https://www.instagram.com/p/DgWmfA7OvvY",
       "hostname": "instagram.com",
       "source": "Instagram",
@@ -1771,7 +2217,7 @@
     {
       "id": "https://www.facebook.com/PaaramiDigitalConsulting/videos/ugc-creators-influencers-were-looking-for-you-your-next-paid-brand-collaboration/1175322664932015",
       "title": "Paarami Digital Consulting on Facebook: \"🚨 UGC CREATORS & INFLUENCERS, WE'RE LOOKING FOR YOU! 🎬🔥 Your next PAID brand collaboration could be …\"",
-      "description": "Got a portfolio you're proud of? We want to see it! 👀 Here's how to connect with us: 1️⃣ Follow @paarami.digital 2️⃣ DM us your portfolio & previous brand collaborations. 💬 Tag your creator bestie who deserves more brand deals! Let's get you in front of more brands! 🚀 UGCCreatorIndia #PaidCollaboration #BrandCollaboration #IndianInfluencers #ContentCreatorsIndia Author: Paarami Digital Consulti",
+      "description": "Paarami Digital Consulting on Facebook: \"🚨 UGC CREATORS & INFLUENCERS, WE'RE LOOKING FOR YOU! 🎬🔥 Your next PAID brand collaboration could be …\" 🚨 UGC CREATORS & INFLUENCERS, WE'RE LOOKING FOR YOU! 🎬🔥 Your next PAID brand collaboration could be one DM away! 👀💸 Paarami Digital & AI is expanding its creator network, and we're looking for experienced creators who know how to make content that ",
       "url": "https://www.facebook.com/PaaramiDigitalConsulting/videos/ugc-creators-influencers-were-looking-for-you-your-next-paid-brand-collaboration/1175322664932015",
       "hostname": "facebook.com",
       "source": "Facebook",
@@ -2021,15 +2467,16 @@
     {
       "id": "https://www.facebook.com/Thenailnlash/posts/are-you-a-ugc-creatormacro-or-nano-influencer-looking-to-work-with-our-brand-her/1664830302324049",
       "title": "Nail N Lash Studio & Academy on Facebook: \"Nail N Lash Studio & Academy and Jasmeet Kour\"",
-      "description": "💣 No matter your followers count , if you're passionate , creative and based in India. This collab is for you !! Let's grow together Tag your creator friend who needs to see this !!! [ Collaboration, creators, creators fashion, fashion creators, creators gram, micro creators, nano creators, fashion, jewellery, Collab, micro influencer, Nano influencer, influencer program, influencers villa, Colla",
+      "description": "Nail N Lash Studio & Academy on Facebook: \"Nail N Lash Studio & Academy and Jasmeet Kour\" Are you a UGC creator,macro or nano influencer looking to work with our brand? Here is your chance to be a part of our collaboration network. 🤩 To apply : 1️⃣follow our page NAIL ,EYELASH AND PERMANENT MAKEUP STUDIO AND ACADEMY NAIL N LASH STUDIO AND ACADEMY LLP 2️⃣Share this reel in our DM's 💌 3️⃣Commet DO",
       "url": "https://www.facebook.com/Thenailnlash/posts/are-you-a-ugc-creatormacro-or-nano-influencer-looking-to-work-with-our-brand-her/1664830302324049",
       "hostname": "facebook.com",
       "source": "Facebook",
       "niches": [
-        "Fashion"
+        "Beauty"
       ],
       "platforms": [
-        "Any"
+        "Instagram",
+        "UGC"
       ],
       "pay": "Not stated",
       "minFollowers": null,
@@ -2240,7 +2687,7 @@
     {
       "id": "https://www.linkedin.com/posts/raj-s-177b14248_creatoreconomy-infkuencermarketing-brands-activity-7533077341288153088-ZrTV",
       "title": "What are your views on the fast growing Creator Economy? Fro | LinkedIn",
-      "description": "Roughly 68% of Indian consumers trust creator recommendations over traditional ads (31%), especially across Tier-2 and Tier-3 cities where vernacular storytelling beats polished scripts. So, is this a passing phase? Not even close. It is a structural shift from passive reach to active trust. Here is how things will pan out in India: [...] India’s top digital creators are already commanding mainstr",
+      "description": "India’s top digital creators are already commanding mainstream brand deals and red-carpet relevance, while traditional stars are forced to launch YouTube channels and candid reels just to keep up.Superstars still win at instant national prestige. However, fame only rents attention—trust converts it. The Indian brands that win the next decade will use celebrities to open the door at scale, and cred",
       "url": "https://www.linkedin.com/posts/raj-s-177b14248_creatoreconomy-infkuencermarketing-brands-activity-7533077341288153088-ZrTV",
       "hostname": "linkedin.com",
       "source": "LinkedIn",
@@ -2248,6 +2695,8 @@
         "General"
       ],
       "platforms": [
+        "Instagram",
+        "YouTube",
         "LinkedIn"
       ],
       "pay": "Paid",
@@ -2621,6 +3070,25 @@
       "firstSeen": "2026-12-09"
     },
     {
+      "id": "https://www.instagram.com/reel8/reel/DghXISvow18",
+      "title": "DIVAHOUSE🧿|| jewellery collab on Instagram: \"A very warm welcome to all the content creator, micro/nano influencers, bloggers and vloggers. You a…\"",
+      "description": "DIVAHOUSE🧿 | jewellery collab on Instagram: \"A very warm welcome to all the content creator, micro/nano influencers, bloggers and vloggers. You a…\" A very warm welcome to all the content creator, micro/nano influencers, bloggers and vloggers. You are absolutely at the right place. We are here to provide collaboration opportunities for you to grow. For small creators and influencers it’s very diff",
+      "url": "https://www.instagram.com/reel8/reel/DghXISvow18",
+      "hostname": "instagram.com",
+      "source": "Instagram",
+      "niches": [
+        "Fashion"
+      ],
+      "platforms": [
+        "Instagram"
+      ],
+      "pay": "Paid + barter",
+      "minFollowers": null,
+      "languages": [],
+      "published": "2026-12-04",
+      "firstSeen": "2026-12-12"
+    },
+    {
       "id": "https://www.instagram.com/reel/DgfErBzsagi",
       "title": "Priyanshu Raval on Instagram: \"Content creators & micro-influencers, suno! 📢✨ Hum dhoond rahe hain passionate creators ko ek exciti…\"",
       "description": "Chalo saath milkar kuch amazing banate hain! 🚀 . . . Keywords: Micro influencers needed in India, Barter collaboration for small creators, Brand collaboration opportunities 2026, Content creators wanted for barter deal, How to get brand deals as a micro influencer, UGC creators India, Influencer marketing agency collaboration, Paid and barter collab India. . . [...] bartercollaboration ##collabor",
@@ -2682,6 +3150,27 @@
       "languages": [],
       "published": "2026-12-03",
       "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "https://www.instagram.com/reel/DgfP3pQJUt8",
+      "title": "Gopal Sen on Instagram: \"SKYVIK TRIPOD – A Must-Have Gadget for Content Creators! 🔥 Looking for a reliable tripod for your In…\"",
+      "description": "Skyvik tripod, Skyvik tripod review, best tripod for mobile, mobile tripod for content creators, tripod for Instagram reels, tripod for YouTube videos, best vlogging tripod, smartphone tripod, mobile photography accessories, content creation gadgets, video recording tripod, budget tripod for creators, creator setup India, travel vlogging accessories. SkyvikTripod #ContentCreation #MobileTripod #Vl",
+      "url": "https://www.instagram.com/reel/DgfP3pQJUt8",
+      "hostname": "instagram.com",
+      "source": "Instagram",
+      "niches": [
+        "Tech",
+        "Travel"
+      ],
+      "platforms": [
+        "Instagram",
+        "YouTube"
+      ],
+      "pay": "Not stated",
+      "minFollowers": null,
+      "languages": [],
+      "published": "2026-12-03",
+      "firstSeen": "2026-12-12"
     },
     {
       "id": "https://www.instagram.com/reel/DgchpwHlJW0",
@@ -2763,7 +3252,7 @@
     {
       "id": "https://www.threads.com/@nayak_bandana/post/DgFPS3ulHb4/premium-beauty-creators-wanted-urgent-paid-ugc-campaign-looking-for-selected",
       "title": "✨ PREMIUM BEAUTY CREATORS WANTED! ✨ 🚨 URGENT PAID UGC CAMPAIGN Looking for 100 selected beauty creators 💄 💰 Payout: ₹400 📌 Eligibility: 3K+ followers 🎬 Deliverables: 1 Reel + 1 Video Story 📅 Go Live: 24th–27th November 🚫 No boosting required! ✨ Only quality & premium profiles will be considered. ✨ Priority to creators with previously approved brand collaboration profiles. Interested? DM your Instagram profile link NOW! 💌 Brand reveal for shortlisted creators only.",
-      "description": "Log in Thread 640 views nayak\\_bandana 11/23/26 ✨ PREMIUM BEAUTY CREATORS WANTED! ✨ 🚨 URGENT PAID UGC CAMPAIGN Looking for 100 selected beauty creators 💄 💰 Payout: ₹400 📌 Eligibility: 3K+ followers 🎬 Deliverables: 1 Reel + 1 Video Story 📅 Go Live: 24th–27th November 🚫 No boosting required! ✨ Only quality & premium profiles will be considered. ✨ Priority to creators with previously approved ",
+      "description": "Log in Thread 640 views nayak\\_bandana 11/23/26 ✨ PREMIUM BEAUTY CREATORS WANTED! ✨ 🚨 URGENT PAID UGC CAMPAIGN Looking for 100 selected beauty creators 💄 💰 Payout: ₹400 📌 Eligibility: 3K+ followers 🎬 Deliverables: 1 Reel + 1 Video Story 📅 Go Live: 24th–27th November 🚫 No boosting required! ✨ Only quality & premium profiles will be considered. ✨ Priority to creators with previously approved",
       "url": "https://www.threads.com/@nayak_bandana/post/DgFPS3ulHb4/premium-beauty-creators-wanted-urgent-paid-ugc-campaign-looking-for-selected",
       "hostname": "threads.com",
       "source": "Threads",
@@ -2879,7 +3368,7 @@
     {
       "id": "https://www.instagram.com/reel/DgcyVNzA17l",
       "title": "Sukh Kaur Gill on Instagram: \"✨ D'ALBA NEW PRODUCT LAUNCH – CREATOR ONBOARDING FORM! Beauty and skincare creators, here's an oppor…\"",
-      "description": "2️⃣ Comment FORM below and I'll DM you the application link. 📢 Join my Instagram channel PR Collab Forms from my profile for DAILY PR forms, paid collaborations & barter opportunities for Nano, Micro, Macro and creators of ALL sizes. Save this post and share it with your creator friends! ❤️ D'Alba new product launch campaign, D'Alba creator onboarding form, D'Alba influencer collaboration India, ",
+      "description": "2️⃣ Comment FORM below and I'll DM you the application link. 📢 Join my Instagram channel PR Collab Forms from my profile for DAILY PR forms, paid collaborations & barter opportunities for Nano, Micro, Macro and creators of ALL sizes. Save this post and share it with your creator friends! ❤️ D'Alba new product launch campaign, D'Alba creator onboarding form, D'Alba influencer collaboration India,",
       "url": "https://www.instagram.com/reel/DgcyVNzA17l",
       "hostname": "instagram.com",
       "source": "Instagram",
@@ -2894,6 +3383,44 @@
       "languages": [],
       "published": "2026-12-02",
       "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "https://www.instagram.com/reel/DgeEq9Ep92Q",
+      "title": "Starangel - jewellery store on Instagram: \"OUR LAST COLLABORATION OF 2026 IS HERE! Calling all Nano & Micro Influencers! Are you a content crea…\"",
+      "description": "HOW TO JOIN: 1. Follow @starangel.in 2. Share this reel with us in DM. 3. Comment \"DONE\" below. [...] Tag your creator friends who shouldn't miss this opportunity! Let's make this last collaboration of 2026 special! Starangel #InfluencerCollaboration #BrandCollaboration #NanoInfluencers #MicroInfluencers InstagramCollaboration SmallCreators IndianCreators ContentCreatorsIndia CreatorCommunity Smal",
+      "url": "https://www.instagram.com/reel/DgeEq9Ep92Q",
+      "hostname": "instagram.com",
+      "source": "Instagram",
+      "niches": [
+        "Fashion"
+      ],
+      "platforms": [
+        "Instagram"
+      ],
+      "pay": "Not stated",
+      "minFollowers": null,
+      "languages": [],
+      "published": "2026-12-02",
+      "firstSeen": "2026-12-12"
+    },
+    {
+      "id": "https://www.instagram.com/reel/DgaHET8IVtT",
+      "title": "Mishti Parekh🪼 on Instagram: \"All the growing fashion brands hi! My name is Mishti and I would really love to make content around …\"",
+      "description": "Mishti Parekh🪼 on Instagram: \"All the growing fashion brands hi! My name is Mishti and I would really love to make content around …\" All the growing fashion brands hi! My name is Mishti and I would really love to make content around my festival outfits 🥺🩶 Please let me know if you are interested 🦕🧘‍♀️ Fashionbrands #fypppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppp #gro",
+      "url": "https://www.instagram.com/reel/DgaHET8IVtT",
+      "hostname": "instagram.com",
+      "source": "Instagram",
+      "niches": [
+        "Fashion"
+      ],
+      "platforms": [
+        "Instagram"
+      ],
+      "pay": "Not stated",
+      "minFollowers": null,
+      "languages": [],
+      "published": "2026-12-01",
+      "firstSeen": "2026-12-09"
     },
     {
       "id": "https://www.instagram.com/reel8/reel/DgaelGhKnst",
@@ -3299,6 +3826,69 @@
       "firstSeen": "2026-12-11"
     },
     {
+      "id": "https://www.instagram.com/reel/DgZz0MysPOu",
+      "title": "Cerebix on Instagram: \"📣 Calling Influencers & UGC Creators! 💜 Got fresh ideas and scroll-stopping hooks? Create engaging, …\"",
+      "description": "Cerebix on Instagram: \"📣 Calling Influencers & UGC Creators! 💜 Got fresh ideas and scroll-stopping hooks? Create engaging, …\" 📣 Calling Influencers & UGC Creators! 💜 Got fresh ideas and scroll-stopping hooks? Create engaging, trend-led reels with Cerebix Oats through a paid collaboration! 🎬✨ Share your profile, previous work and rates through our application form. 👉 Apply now — Cerebix #Cere",
+      "url": "https://www.instagram.com/reel/DgZz0MysPOu",
+      "hostname": "instagram.com",
+      "source": "Instagram",
+      "niches": [
+        "General"
+      ],
+      "platforms": [
+        "Instagram",
+        "UGC"
+      ],
+      "pay": "Paid",
+      "minFollowers": null,
+      "languages": [],
+      "published": "2026-12-01",
+      "firstSeen": "2026-12-12"
+    },
+    {
+      "id": "https://www.instagram.com/reel6/reel/Dgbx5-oucOY",
+      "title": "Nano Influencer on Instagram: \"Looking for YouTube creators for a tech brand? Start with NanoInfluencer’s free Technology list: web…\"",
+      "description": "Nano Influencer on Instagram: \"Looking for YouTube creators for a tech brand? Start with NanoInfluencer’s free Technology list: web…\" Looking for YouTube creators for a tech brand? Start with NanoInfluencer’s free Technology list: website footer → Free Tools → Top YouTube → Technology. Compare subscribers, views, likes, and engagement rates. Switch to engagement-rate sorting to explore the list fr",
+      "url": "https://www.instagram.com/reel6/reel/Dgbx5-oucOY",
+      "hostname": "instagram.com",
+      "source": "Instagram",
+      "niches": [
+        "Tech"
+      ],
+      "platforms": [
+        "Instagram",
+        "YouTube"
+      ],
+      "pay": "Not stated",
+      "minFollowers": null,
+      "languages": [],
+      "published": "2026-12-01",
+      "firstSeen": "2026-12-12"
+    },
+    {
+      "id": "https://www.instagram.com/reel/DgXNUW8yEka",
+      "title": "Muskan on Instagram: \"Comment for links 🔗 . content creator essentials, influencer setup, content creator setup, creator e…\"",
+      "description": "phone photography accessories, Instagram reel setup, home content studio, beginner content creator equipment, influencer lifestyle India, Indian content creator, fashion and lifestyle influencer, UGC creator India, tech accessories for creators, creator tools, content creation gadgets, affordable creator setup Tech collaborations, lighting equipment collaborations, tripod brand collaborations, mob",
+      "url": "https://www.instagram.com/reel/DgXNUW8yEka",
+      "hostname": "instagram.com",
+      "source": "Instagram",
+      "niches": [
+        "Fashion",
+        "Tech",
+        "Travel",
+        "Lifestyle"
+      ],
+      "platforms": [
+        "Instagram",
+        "UGC"
+      ],
+      "pay": "Paid",
+      "minFollowers": null,
+      "languages": [],
+      "published": "2026-11-30",
+      "firstSeen": "2026-12-08"
+    },
+    {
       "id": "https://www.instagram.com/reel/DfOVldDoxpJ",
       "title": "COMMENT LINK and I'll DM you my WhatsApp group ...",
       "description": "COMMENT LINK and I'll DM you my WhatsApp group link ✨ I share daily brand collab forms + brand event entry forms inside - paid, barter,",
@@ -3474,13 +4064,12 @@
     {
       "id": "https://www.facebook.com/ChauhanShivangini1/posts/1-million-reach-and-a-little-manifestation-lets-see-what-happens-brand-collabora/1788529333273487",
       "title": "Free Brand Collaboration Offer for Gurugram Influencer",
-      "description": "(Brand collaboration, Indian content creator, lifestyle influencer, mom ... form to fill out. Once the brand responds, she moves the conversation to",
+      "description": "I'm an independent content creator building an audience through authentic conversations, relatable content, civic awareness, social issues, entertainment,",
       "url": "https://www.facebook.com/ChauhanShivangini1/posts/1-million-reach-and-a-little-manifestation-lets-see-what-happens-brand-collabora/1788529333273487",
       "hostname": "facebook.com",
       "source": "Facebook",
       "niches": [
-        "Parenting",
-        "Lifestyle"
+        "General"
       ],
       "platforms": [
         "Any"
@@ -3551,16 +4140,17 @@
     },
     {
       "id": "https://www.linkedin.com/posts/anjali-shaw-9bb233216_influencermarketing-agency-marketing-activity-7532025480942706689-4jQs",
-      "title": "Anjali Shaw | 154 comments",
-      "description": "We're planning upcoming influencer campaigns and. We have 100k+ influencers on Influwize, plenty of micro creators in haircare and skincare across India.",
+      "title": "What we're looking for: - Influencer sourcing & negotiation (Nano to Macro + Celebrities) - Campaign",
+      "description": "What we're looking for: - Influencer sourcing & negotiation (Nano to Macro + Celebrities) - Campaign planning, briefing & content coordination - Execution, posting & reporting Campaign details: - Categories: micro creators - Platforms: Instagram + YouTube - Location: Pan-India - Timeline: Starting soon If you're an agency, please share: 1. campaign links 2. Your creator network strength (categorie",
       "url": "https://www.linkedin.com/posts/anjali-shaw-9bb233216_influencermarketing-agency-marketing-activity-7532025480942706689-4jQs",
       "hostname": "linkedin.com",
       "source": "LinkedIn",
       "niches": [
-        "Beauty"
+        "General"
       ],
       "platforms": [
-        "Any"
+        "Instagram",
+        "YouTube"
       ],
       "pay": "Not stated",
       "minFollowers": null,
@@ -3693,45 +4283,6 @@
       "niches": [
         "Food",
         "Lifestyle"
-      ],
-      "platforms": [
-        "Any"
-      ],
-      "pay": "Barter",
-      "minFollowers": null,
-      "languages": [],
-      "published": null,
-      "firstSeen": "2026-11-29"
-    },
-    {
-      "id": "https://www.instagram.com/reel/Df0XYM_x9JV",
-      "title": "Calling all foodies, creators & cafe lovers! 🤎✨ Good food ...",
-      "description": "❤️ Love food, cooking, lifestyle or creating relatable content? Farmayan Spices is looking to collaborate with Bengaluru-based creators! 🌶️ ✨ Paid &",
-      "url": "https://www.instagram.com/reel/Df0XYM_x9JV",
-      "hostname": "instagram.com",
-      "source": "Instagram",
-      "niches": [
-        "Food",
-        "Lifestyle"
-      ],
-      "platforms": [
-        "Any"
-      ],
-      "pay": "Paid",
-      "minFollowers": null,
-      "languages": [],
-      "published": null,
-      "firstSeen": "2026-11-29"
-    },
-    {
-      "id": "https://www.instagram.com/reel/DgIBJgtvwDA",
-      "title": "Creating magic together✨ Micro influencer collaboration ...",
-      "description": "✨ Good food deserves great content, and we'd love to create something delicious together! We're opening doors for **BARter collaborations** with passionate",
-      "url": "https://www.instagram.com/reel/DgIBJgtvwDA",
-      "hostname": "instagram.com",
-      "source": "Instagram",
-      "niches": [
-        "Food"
       ],
       "platforms": [
         "Any"
@@ -4052,6 +4603,25 @@
       "firstSeen": "2026-12-09"
     },
     {
+      "id": "https://www.instagram.com/p/DgSPHx5MrF5",
+      "title": "NIKITA GURAV on Instagram: \"A very warm welcome to all the content creators, micro/nano influencers, bloggers and vloggers. 🫶🏻 Y…\"",
+      "description": "NIKITA GURAV on Instagram: \"A very warm welcome to all the content creators, micro/nano influencers, bloggers and vloggers. 🫶🏻 Y…\" A very warm welcome to all the content creators, micro/nano influencers, bloggers and vloggers. 🫶🏻 You are absolutely at the right place. We are here to provide collaboration opportunities for you to grow. For small creators and influencers, it’s very difficult to ",
+      "url": "https://www.instagram.com/p/DgSPHx5MrF5",
+      "hostname": "instagram.com",
+      "source": "Instagram",
+      "niches": [
+        "General"
+      ],
+      "platforms": [
+        "Instagram"
+      ],
+      "pay": "Paid + barter",
+      "minFollowers": null,
+      "languages": [],
+      "published": "2026-11-28",
+      "firstSeen": "2026-12-12"
+    },
+    {
       "id": "https://www.instagram.com/reel/DgP00bpzPIC",
       "title": "RIDHIMA JAIN on Instagram: \"✨ Want to collaborate with Ridhima Jain? Here’s how you can be a part of it! We’re looking to connec…\"",
       "description": "We can’t wait to discover new faces, fresh creativity and exciting collaborations! ✨ CreatorCollaboration #FashionInfluencer #MicroInfluencersIndia #IndianFashionCreators #UGCCreators [Image: Video by RIDHIMA JAIN on November 27, 2026. May be an image of dress and text.] Author: @ridhimajainofficial (RIDHIMA JAIN) (verified) Posted: 2026-11-27T13:49:52+00:00 Type: clips Audio: Titli — Chinmayi Sri",
@@ -4152,8 +4722,8 @@
     },
     {
       "id": "https://www.instagram.com/p/DgHa0cNjaQO",
-      "title": "🚀 Influencers, Brands & Campaigns – All in One Place! ...",
-      "description": "Create and manage influencer campaigns 📱. Connect with creators across India 💼 Explore paid and barter collaborations. WhatsApp: +91 93160 77924. WhatsApp: +91",
+      "title": "Influsage on Instagram: \"🚀 Influencers, Brands & Campaigns – All in One Place! Are you a content creator looking for brand co…\"",
+      "description": "📱 Get influencer marketing & social media management services 🇮🇳 Connect with creators across India 💼 Explore paid and barter collaborations Whether you're a creator ready to earn or a brand ready to grow, Influsage brings opportunities together! 🔥 One platform. Endless opportunities. Real connections. Ready to collaborate? Let's grow together! 🌐 Website: www.influsage.com 📲 Contact / Whats",
       "url": "https://www.instagram.com/p/DgHa0cNjaQO",
       "hostname": "instagram.com",
       "source": "Instagram",
@@ -4161,7 +4731,7 @@
         "General"
       ],
       "platforms": [
-        "Any"
+        "Instagram"
       ],
       "pay": "Paid + barter",
       "minFollowers": null,
@@ -4434,7 +5004,7 @@
       "platforms": [
         "Instagram"
       ],
-      "pay": "Paid + barter",
+      "pay": "Paid",
       "minFollowers": 0,
       "languages": [],
       "published": "2026-11-26",
@@ -4530,7 +5100,7 @@
       "platforms": [
         "Instagram"
       ],
-      "pay": "Paid + barter",
+      "pay": "Paid",
       "minFollowers": null,
       "languages": [],
       "published": null,
@@ -4635,6 +5205,26 @@
       "firstSeen": "2026-12-05"
     },
     {
+      "id": "https://www.instagram.com/reel/DgIBJgtvwDA",
+      "title": "Ang | Bespoke Invitations • Custom Stamps on Instagram: \"Creating magic together✨ Micro influencer collaboration, brand collaboration, influencer marketing, …\"",
+      "description": "Ang | Bespoke Invitations • Custom Stamps on Instagram: \"Creating magic together✨ Micro influencer collaboration, brand collaboration, influencer marketing, …\" Creating magic together✨ Micro influencer collaboration, brand collaboration, influencer marketing, small business collaboration, creative partnerships, lifestyle influencers, fashion influencers, content creators, brand partnerships, influ",
+      "url": "https://www.instagram.com/reel/DgIBJgtvwDA",
+      "hostname": "instagram.com",
+      "source": "Instagram",
+      "niches": [
+        "Fashion",
+        "Lifestyle"
+      ],
+      "platforms": [
+        "Instagram"
+      ],
+      "pay": "Not stated",
+      "minFollowers": null,
+      "languages": [],
+      "published": "2026-11-24",
+      "firstSeen": "2026-11-29"
+    },
+    {
       "id": "https://www.instagram.com/p/DgIgh06ynS9",
       "title": "Avyaan Enterprises on Instagram: \"🎥 UGC CREATORS WANTED! Avyaan Enterprises is expanding its creator network. We’re looking for talent…\"",
       "description": "Avyaan Enterprises on Instagram: \"🎥 UGC CREATORS WANTED! Avyaan Enterprises is expanding its creator network. We’re looking for talent…\" 🎥 UGC CREATORS WANTED! Avyaan Enterprises is expanding its creator network. We’re looking for talented UGC creators across India who can produce engaging, natural and conversion-focused product videos for our clients. The videos will be used for: ✅ Meta Ads — F",
@@ -4657,15 +5247,17 @@
     {
       "id": "https://www.instagram.com/p/DgJydvAp1FC",
       "title": "NOVARA MEDIA on Instagram: \"✨ **CREATORS WANTED | NORTH INDIA** Are you a content creator looking for exciting brand collaborati…\"",
-      "description": "NOVARA MEDIA on Instagram: \"✨ CREATORS WANTED | NORTH INDIA Are you a content creator looking for exciting brand collaborati…\" ✨ CREATORS WANTED | NORTH INDIA Are you a content creator looking for exciting brand collaboration opportunities? This is your chance to be a part of something amazing! 🤍 Novara Media is onboarding 200 creators for an upcoming skincare campaign with a famous skincare bran",
+      "description": "📍 Creators from Delhi, Haryana, Punjab, Himachal Pradesh, Uttarakhand, Uttar Pradesh, Rajasthan, Jammu & Kashmir, Chandigarh, Ladakh and Bihar are welcome to join. Whether you’re a beauty influencer, skincare enthusiast, lifestyle creator or a UGC creator, we would love to hear from you! 💬 Interested in being a part of this campaign? Comment “INTERESTED” below and our team will connect with you ",
       "url": "https://www.instagram.com/p/DgJydvAp1FC",
       "hostname": "instagram.com",
       "source": "Instagram",
       "niches": [
-        "Beauty"
+        "Beauty",
+        "Lifestyle"
       ],
       "platforms": [
-        "Instagram"
+        "Instagram",
+        "UGC"
       ],
       "pay": "Not stated",
       "minFollowers": null,
@@ -5079,7 +5671,7 @@
     {
       "id": "https://www.instagram.com/reel/DgFcOYVy9Ue",
       "title": "Aainaah - Mirror the love within ❤️ on Instagram: \"❤️ COLLABORATE WITH AAINAAH & GET REWARDED! Are you a micro-influencer or someone who simply loves c…\"",
-      "description": "1. You must have at least 100+ followers on Instagram. 2. Visit our Aainaah store in Nagpur. 3. Create an engaging Reel featuring Aainaah, our store, collections or your shopping experience. 4. Share your Reel with us through Instagram DM for review and approval. 5. Once approved, publish the Reel and tag @aainaah_selflove. 6. Get to PICK & CHOOSE PRODUCTS WORTH ₹800 ABSOLUTELY FREE! 🎁 [...] A fe",
+      "description": "Aainaah - Mirror the love within ❤️ on Instagram: \"❤️ COLLABORATE WITH AAINAAH & GET REWARDED! Are you a micro-influencer or someone who simply loves c…\" ❤️ COLLABORATE WITH AAINAAH & GET REWARDED! Are you a micro-influencer or someone who simply loves creating content? We want to collaborate with YOU! How to participate: [...] 1. You must have at least 100+ followers on Instagram. 2. Visit our Aa",
       "url": "https://www.instagram.com/reel/DgFcOYVy9Ue",
       "hostname": "instagram.com",
       "source": "Instagram",
@@ -5224,7 +5816,7 @@
       "platforms": [
         "Instagram"
       ],
-      "pay": "Paid + barter",
+      "pay": "Paid",
       "minFollowers": 50000,
       "languages": [],
       "published": "2026-11-23",
@@ -5410,25 +6002,6 @@
       "firstSeen": "2026-11-24"
     },
     {
-      "id": "https://www.instagram.com/p/Df9moocMgEu",
-      "title": "A very warm welcome to all the content creators, micro ...",
-      "description": "... nano influencers, bloggers and vloggers. You are absolutely at the right place. We are here to provide collaboration opportunities for you to grow. For",
-      "url": "https://www.instagram.com/p/Df9moocMgEu",
-      "hostname": "instagram.com",
-      "source": "Instagram",
-      "niches": [
-        "General"
-      ],
-      "platforms": [
-        "Any"
-      ],
-      "pay": "Not stated",
-      "minFollowers": null,
-      "languages": [],
-      "published": null,
-      "firstSeen": "2026-11-21"
-    },
-    {
       "id": "https://www.instagram.com/p/DgAOIkFDTAQ",
       "title": "Tech India on Instagram: \"Instagram Reels can now earn creators Amazon commissions! Tag products, share recommendations and un…\"",
       "description": "Tech India on Instagram: \"Instagram Reels can now earn creators Amazon commissions! Tag products, share recommendations and un…\" Instagram Reels can now earn creators Amazon commissions! Tag products, share recommendations and unlock new income opportunities. Should India get this next? 🚀 TechIndia #Instagram #Amazon #Reels #CreatorEconomy [Image: Photo by Tech India on November 21, 2026.] [Image",
@@ -5462,7 +6035,7 @@
       "platforms": [
         "Instagram"
       ],
-      "pay": "Paid + barter",
+      "pay": "Barter",
       "minFollowers": null,
       "languages": [],
       "published": "2026-11-21",
@@ -5486,6 +6059,25 @@
       "languages": [],
       "published": "2026-11-21",
       "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "https://www.instagram.com/p/Df9moocMgEu",
+      "title": "NIKITA GURAV on Instagram: \"A very warm welcome to all the content creators, micro/nano influencers, bloggers and vloggers. You …\"",
+      "description": "Just follow @kitz_boutique 🫶🏻 and DM us to get more details. Note: It is only for Indian citizens. We don’t deliver outside India. Also, please don’t message us for barter or paid collabs, as we have very limited vacancies available and we want to give the slots to INTERESTED sponsors only. Information: I’m not using any automation, so DMs won’t be sent instantly. Everyone will receive a reply, ",
+      "url": "https://www.instagram.com/p/Df9moocMgEu",
+      "hostname": "instagram.com",
+      "source": "Instagram",
+      "niches": [
+        "General"
+      ],
+      "platforms": [
+        "Instagram"
+      ],
+      "pay": "Paid + barter",
+      "minFollowers": null,
+      "languages": [],
+      "published": "2026-11-20",
+      "firstSeen": "2026-11-21"
     },
     {
       "id": "https://www.instagram.com/reel/Df-DXGIMZ9B",
@@ -5797,7 +6389,7 @@
     {
       "id": "https://www.instagram.com/p/Df8q83jD27g",
       "title": "@furniquote on Instagram: \"🚀 Looking for Instagram Micro-Influencers for a Brand Collaboration! We are looking for passionate I…\"",
-      "description": "@furniquote on Instagram: \"🚀 Looking for Instagram Micro-Influencers for a Brand Collaboration! We are looking for passionate I…\" 🚀 Looking for Instagram Micro-Influencers for a Brand Collaboration! We are looking for passionate Instagram creators to collaborate with FurniQuote, a growing software platform built for the furniture industry. 📍 Preferred Locations: Ahmedabad Mumbai Pune Bangalore ",
+      "description": "@furniquote on Instagram: \"🚀 Looking for Instagram Micro-Influencers for a Brand Collaboration! We are looking for passionate I…\" 🚀 Looking for Instagram Micro-Influencers for a Brand Collaboration! We are looking for passionate Instagram creators to collaborate with FurniQuote, a growing software platform built for the furniture industry. 📍 Preferred Locations: Ahmedabad Mumbai Pune Bangalore",
       "url": "https://www.instagram.com/p/Df8q83jD27g",
       "hostname": "instagram.com",
       "source": "Instagram",
@@ -6220,25 +6812,6 @@
       "firstSeen": "2026-11-18"
     },
     {
-      "id": "https://www.instagram.com/p/DfzULJyMVuS",
-      "title": "A very warm welcome to all the content creators, micro/nano influencers, ...",
-      "description": "You are absolutely at the right place. We are here to provide collaboration opportunities for you to grow. For small creators and influencers, it's very",
-      "url": "https://www.instagram.com/p/DfzULJyMVuS",
-      "hostname": "instagram.com",
-      "source": "Instagram",
-      "niches": [
-        "General"
-      ],
-      "platforms": [
-        "Any"
-      ],
-      "pay": "Not stated",
-      "minFollowers": null,
-      "languages": [],
-      "published": null,
-      "firstSeen": "2026-11-18"
-    },
-    {
       "id": "https://www.linkedin.com/posts/officialtonyrobbins_when-i-was-five-i-wanted-to-be-a-fireman-activity-7528502328199483393-u2Qt",
       "title": "Tony Robbins' Post",
       "description": "When I was five, I wanted to be a fireman. I wanted to save people's lives. At seven, I wanted to be a police artist and draw pictures to catch the bad guys",
@@ -6526,13 +7099,34 @@
       "firstSeen": "2026-12-09"
     },
     {
+      "id": "https://www.instagram.com/reel/Df48hLWSrnE",
+      "title": "Ambria Cuisines on Instagram: \"Are you a creator looking for barter collaboration? Comment Barter ! #ambria #fyp #foryou #explore #…\"",
+      "description": "Ambria Cuisines on Instagram: \"Are you a creator looking for barter collaboration? Comment Barter ! #ambria #fyp #foryou #explore #…\" Are you a creator looking for barter collaboration? Comment Barter ! ambria #fyp #foryou #explore #food [Image: Video by Ambria Cuisines on November 18, 2026. May be an image of house plant, bird of paradise flower and text.] Author: @ambriacuisines (Ambria Cuisines",
+      "url": "https://www.instagram.com/reel/Df48hLWSrnE",
+      "hostname": "instagram.com",
+      "source": "Instagram",
+      "niches": [
+        "Food"
+      ],
+      "platforms": [
+        "Instagram"
+      ],
+      "pay": "Barter",
+      "minFollowers": null,
+      "languages": [],
+      "published": "2026-11-18",
+      "firstSeen": "2026-12-12"
+    },
+    {
       "id": "https://www.instagram.com/p/Df1qnXCkzJz",
       "title": "Aditi Choudhary | Content Creator on Instagram: \"Creators, your next brand collaboration might be right here! 💌✨ Don’t forget to follow me ( @aditii.…\"",
-      "description": "Inde Wild is looking for creators with aesthetic profiles for an exciting paid collaboration. Commercials: ₹1,500 Think your profile fits the requirements? Comment ‘COLLAB’ to receive the application form. Honey lovers, here’s a sweet collaboration opportunity! 🍯💛 Dabur Honey is looking for lifestyle creators for a paid campaign. Commercials: ₹3,500 (product cost included) Interested? Comment ‘C",
+      "description": "If you love creating fashion content and showcasing new finds, this one’s for you! Comment ‘COLLAB’ to get the collaboration form link. A little reminder that your next paid collaboration could be here! 💗 Veet is looking for creators with 10K+ followers for a relatable and informative campaign. Interested in being part of it? Comment ‘COLLAB’ to get the form link! Calling all beauty and lifestyle",
       "url": "https://www.instagram.com/p/Df1qnXCkzJz",
       "hostname": "instagram.com",
       "source": "Instagram",
       "niches": [
+        "Beauty",
+        "Fashion",
         "Lifestyle"
       ],
       "platforms": [
@@ -6947,6 +7541,44 @@
       "firstSeen": "2026-12-08"
     },
     {
+      "id": "https://www.instagram.com/reel/Df0XYM_x9JV",
+      "title": "OTP - Oven Tawa Pan on Instagram: \"Calling all foodies, creators & cafe lovers! 🤎✨ Good food deserves great content, and we’d love to c…\"",
+      "description": "OTP - Oven Tawa Pan on Instagram: \"Calling all foodies, creators & cafe lovers! 🤎✨ Good food deserves great content, and we’d love to c…\" Calling all foodies, creators & cafe lovers! 🤎✨ Good food deserves great content, and we’d love to create something delicious together! We’re opening doors for BARter collaborations with passionate content creators and influencers who love exploring new cafes,",
+      "url": "https://www.instagram.com/reel/Df0XYM_x9JV",
+      "hostname": "instagram.com",
+      "source": "Instagram",
+      "niches": [
+        "Food"
+      ],
+      "platforms": [
+        "Instagram"
+      ],
+      "pay": "Barter",
+      "minFollowers": null,
+      "languages": [],
+      "published": "2026-11-16",
+      "firstSeen": "2026-11-29"
+    },
+    {
+      "id": "https://www.instagram.com/p/DfzULJyMVuS",
+      "title": "NIKITA GURAV on Instagram: \"A very warm welcome to all the content creators, micro/nano influencers, bloggers and vloggers. You …\"",
+      "description": "NIKITA GURAV on Instagram: \"A very warm welcome to all the content creators, micro/nano influencers, bloggers and vloggers. You …\" A very warm welcome to all the content creators, micro/nano influencers, bloggers and vloggers. You are absolutely at the right place. We are here to provide collaboration opportunities for you to grow. For small creators and influencers, it’s very difficult to get col",
+      "url": "https://www.instagram.com/p/DfzULJyMVuS",
+      "hostname": "instagram.com",
+      "source": "Instagram",
+      "niches": [
+        "General"
+      ],
+      "platforms": [
+        "Instagram"
+      ],
+      "pay": "Paid + barter",
+      "minFollowers": null,
+      "languages": [],
+      "published": "2026-11-16",
+      "firstSeen": "2026-11-18"
+    },
+    {
       "id": "https://www.instagram.com/reel/Df1Ur8oh2wA",
       "title": "ELAYERS BY MAYA | JEWELLERY on Instagram: \"Calling all UGC creators! Comment “Jewelry” if you’d love to collaborate with us, and we’ll be in to…\"",
       "description": "ELAYERS BY MAYA | JEWELLERY on Instagram: \"Calling all UGC creators! Comment “Jewelry” if you’d love to collaborate with us, and we’ll be in to…\" Calling all UGC creators! Comment “Jewelry” if you’d love to collaborate with us, and we’ll be in touch soon.🤍✨ . collaboration #ugccreatorsneeded #callingoutcreators #ugccreators [Image: Video by ELAYERS BY MAYA | JEWELLERY on November 16, 2026. May be",
@@ -7269,7 +7901,7 @@
       "platforms": [
         "Instagram"
       ],
-      "pay": "Paid + barter",
+      "pay": "Paid",
       "minFollowers": null,
       "languages": [],
       "published": null,
@@ -7431,7 +8063,7 @@
     {
       "id": "https://www.instagram.com/reel/Dfw5ZC0BxBH",
       "title": "Subhashree Karmakar on Instagram: \"POV: Your PR form submissions are finally turning into BEAUTIFUL PR packages! 😍📦 Kay Beauty & Swiss …\"",
-      "description": "Comment PR FORM if you want more such opportunities! ❤️ PR form for influencers, Kay Beauty PR, Swiss Beauty PR, free PR packages India, beauty PR opportunities, PR packages for beginners, how to get PR from brands, influencer marketing India, beauty creator, Instagram PR collaboration, PR unboxing. PRPackages #KayBeauty #SwissBeauty #PRForm #BeautyPR InfluencerIndia PROpportunities ContentCreator",
+      "description": "Subhashree Karmakar on Instagram: \"POV: Your PR form submissions are finally turning into BEAUTIFUL PR packages! 😍📦 Kay Beauty & Swiss …\" POV: Your PR form submissions are finally turning into BEAUTIFUL PR packages! 😍📦 Kay Beauty & Swiss Beauty PR? YESSS! 💗✨ To all the aspiring creators and beginners out there, don’t stop filling those PR forms. Your next PR package could be from your dream b",
       "url": "https://www.instagram.com/reel/Dfw5ZC0BxBH",
       "hostname": "instagram.com",
       "source": "Instagram",
@@ -8633,7 +9265,7 @@
     {
       "id": "https://www.instagram.com/p/DfbufxXIWg_",
       "title": "FOODISM on Instagram: \"Brands, are you ready to create something delicious together? 🧡 Looking for authentic UGC content th…\"",
-      "description": "FOODISM on Instagram: \"Brands, are you ready to create something delicious together? 🧡 Looking for authentic UGC content th…\" Brands, are you ready to create something delicious together? 🧡 Looking for authentic UGC content that connects with real food lovers? Foodism brings together a growing community of 11K+ creators and home chefs who can help your brand create relatable food content, build ",
+      "description": "FOODISM on Instagram: \"Brands, are you ready to create something delicious together? 🧡 Looking for authentic UGC content th…\" Brands, are you ready to create something delicious together? 🧡 Looking for authentic UGC content that connects with real food lovers? Foodism brings together a growing community of 11K+ creators and home chefs who can help your brand create relatable food content, build",
       "url": "https://www.instagram.com/p/DfbufxXIWg_",
       "hostname": "instagram.com",
       "source": "Instagram",
@@ -8749,19 +9381,21 @@
     },
     {
       "id": "https://hashfame.com/influencer-marketing-jobs",
-      "title": "9 Influencer Marketing Jobs in India December 2026 – Available on HashFame",
-      "description": "Required: 1,000 Male Influencers | Perfume Barter Collaboration Looking for male influencers for a perfume brand collaboration. - Budget: ₹300 per creator - Deliverable: 1 Instagram Reel (non Collab Post) - Product: Perfume (dispatched directly by the brand to each creator's home) - Requirement: 1,000 creators - Execution: End-to-end influencer coordination and campaign management required. Intere",
+      "title": "7 Influencer Marketing Jobs in India December 2026 – Available on HashFame",
+      "description": "Location Interested creators, please DM / share your details. We are looking for an agency for a skincare brand campaign. If your agency has a strong network of relevant creators in Gujarat, we'd love to explore a potential collaboration. Looking for Gujarat Creators in the following categories: Vox Pox Beauty educator Podcast creators New mom creators Gamers & live streamers Platform: YouTube/Ins",
       "url": "https://hashfame.com/influencer-marketing-jobs",
       "hostname": "hashfame.com",
       "source": "Website",
       "niches": [
-        "General"
+        "Beauty",
+        "Parenting",
+        "Gaming"
       ],
       "platforms": [
-        "Instagram"
+        "YouTube"
       ],
-      "pay": "Paid + barter",
-      "minFollowers": 5000,
+      "pay": "Paid",
+      "minFollowers": 20000,
       "languages": [],
       "published": null,
       "firstSeen": "2026-11-12"
@@ -9044,494 +9678,14 @@
       "firstSeen": "2026-12-05"
     },
     {
-      "id": "https://www.instagram.com/reel/Dfmb_lWBbCE",
-      "title": "Jwellery | Bracelet | Earings | Pendants | Customized Hampers | on Instagram: \"Comment \"PR\" And DM @royalcollection.inn . ( small creators collaboration, small instagram creators,…\"",
-      "description": "for nano influencers, collaboration for micro influencers, creator marketing india, influencer marketing opportunities, brand promotion opportunities, content creator opportunities, product collaboration india, small creator sponsorship, work with brands india, new brand collaborations, fashion influencer india, beauty influencer india, lifestyle influencer india, jewellery influencers, accessorie",
-      "url": "https://www.instagram.com/reel/Dfmb_lWBbCE",
-      "hostname": "instagram.com",
-      "source": "Instagram",
-      "niches": [
-        "Beauty",
-        "Fashion",
-        "Lifestyle"
-      ],
-      "platforms": [
-        "Instagram"
-      ],
-      "pay": "Barter",
-      "minFollowers": null,
-      "languages": [],
-      "published": "2026-11-11",
-      "firstSeen": "2026-11-13"
-    },
-    {
-      "id": "https://www.instagram.com/reel/DfmosJUOBOP",
-      "title": "somewhr.in are you a creator who loves new and cool experiences?",
-      "description": "somewhr.in are you a creator who loves new and cool experiences? this one’s for you [ link in bio ] we’re inviting a couple of influencers to come for our spin on the yacht experience🌟 📅 14 · 15 Nov fill out the form in our bio. we’ll reach out if we feel like we’d be a good fit🤍 see you on the yacht 🌟🌟 #spinontheyacht #somewhr #creatorcollab #mumbaiinfluencers #wellnessexperience [influencer",
-      "url": "https://www.instagram.com/reel/DfmosJUOBOP",
-      "hostname": "instagram.com",
-      "source": "Instagram",
-      "niches": [
-        "Fitness"
-      ],
-      "platforms": [
-        "Any"
-      ],
-      "pay": "Not stated",
-      "minFollowers": null,
-      "languages": [],
-      "published": "2026-11-11",
-      "firstSeen": "2026-11-14"
-    },
-    {
-      "id": "https://www.instagram.com/reel/DfhmvCWMy1M",
-      "title": "Phone case brands, this is your chance to get featured!",
-      "description": "Phone case brands, this is your chance to get featured! Let’s create some exciting tech content together. DM for collaboration! 💜 #tech #techcreators #techcreator #website #trend . Tech Creator, Tech Influencer, Tech UGC Creator, Technology Content Creator, iPhone 18 Pro Max, Smartphone Accessories, Phone Case Brands, Mobile Accessories, Tech Gadgets, Gadget Reviews, Tech Collaboration, UGC Creat",
-      "url": "https://www.instagram.com/reel/DfhmvCWMy1M",
-      "hostname": "instagram.com",
-      "source": "Instagram",
-      "niches": [
-        "Tech"
-      ],
-      "platforms": [
-        "UGC"
-      ],
-      "pay": "Not stated",
-      "minFollowers": null,
-      "languages": [],
-      "published": "2026-11-11",
-      "firstSeen": "2026-11-13"
-    },
-    {
-      "id": "https://www.instagram.com/reel/Dfm2wUfTpe9",
-      "title": "shristiikaur One of the questions I get asked a lot in my DMs is, “Should we lie about our location",
-      "description": "shristiikaur One of the questions I get asked a lot in my DMs is, “Should we lie about our location to get Tech UGC opportunities?” And the reason people ask this is because a lot of international tech companies don’t want to work with Indian creators. And it’s true. A lot of companies do have these location barriers. But you wouldn’t want to constantly stress yourself out by chasing companies tha",
-      "url": "https://www.instagram.com/reel/Dfm2wUfTpe9",
-      "hostname": "instagram.com",
-      "source": "Instagram",
-      "niches": [
-        "Tech"
-      ],
-      "platforms": [
-        "UGC"
-      ],
-      "pay": "Not stated",
-      "minFollowers": null,
-      "languages": [],
-      "published": "2026-11-11",
-      "firstSeen": "2026-11-13"
-    },
-    {
-      "id": "https://www.instagram.com/reel/DfmiVM_yedP",
-      "title": "anupallavigowda_official's profile pict",
-      "description": "Log In Sign Up anupallavigowda_official's profile picture Never miss a post from anupallavigowda\\_official Sign up for Instagram to stay in the loop. By continuing, you agree to Instagram's Terms of Use and Privacy Policy. Sign up Log in Video by A N U P A L L A V I G on November 11, 2026. May be an image of one or more people, makeup, dental floss and text. anupallavigowda_official's profile pict",
-      "url": "https://www.instagram.com/reel/DfmiVM_yedP",
-      "hostname": "instagram.com",
-      "source": "Instagram",
-      "niches": [
-        "Beauty",
-        "Travel"
-      ],
-      "platforms": [
-        "Instagram"
-      ],
-      "pay": "Not stated",
-      "minFollowers": null,
-      "languages": [],
-      "published": "2026-11-11",
-      "firstSeen": "2026-11-12"
-    },
-    {
-      "id": "https://www.facebook.com/groups/519308949326255/posts/1793199201937217",
-      "title": "Premium Indian Tea Brand We're looking for creative and ...",
-      "description": "We're assembling a network of passionate food content creators to collaborate on a legacy project for one of India's most heart-led food brands.",
-      "url": "https://www.facebook.com/groups/519308949326255/posts/1793199201937217",
-      "hostname": "facebook.com",
-      "source": "Facebook",
-      "niches": [
-        "Food"
-      ],
-      "platforms": [
-        "Any"
-      ],
-      "pay": "Not stated",
-      "minFollowers": null,
-      "languages": [],
-      "published": null,
-      "firstSeen": "2026-11-11"
-    },
-    {
-      "id": "https://www.tryonedigitallabsind.com/blog/influencer-collaboration-vs-brand-ambassador-programs",
-      "title": "Influencer Collaboration vs Brand Ambassador Programs",
-      "description": "An influencer collaboration is a marketing partnership between a brand and a content creator who has an audience on one or more digital platforms. The creator produces or shares content that introduces the brand, demonstrates a product, explains a service, or communicates a campaign message. Influencer collaborations may be organized for a single campaign or a limited period. Common Types of Influ",
-      "url": "https://www.tryonedigitallabsind.com/blog/influencer-collaboration-vs-brand-ambassador-programs",
-      "hostname": "tryonedigitallabsind.com",
-      "source": "Website",
-      "niches": [
-        "General"
-      ],
-      "platforms": [
-        "Any"
-      ],
-      "pay": "Not stated",
-      "minFollowers": null,
-      "languages": [],
-      "published": null,
-      "firstSeen": "2026-11-11"
-    },
-    {
-      "id": "https://www.facebook.com/groups/938487387046112/posts/2197027957858709",
-      "title": "Now Hiring! Our influencer team is growing again! If you've ...",
-      "description": "Collaborate with our marketing and brand teams to align messaging and promotional activities with our overall marketing strategy. Participate in brand campaigns",
-      "url": "https://www.facebook.com/groups/938487387046112/posts/2197027957858709",
-      "hostname": "facebook.com",
-      "source": "Facebook",
-      "niches": [
-        "General"
-      ],
-      "platforms": [
-        "Any"
-      ],
-      "pay": "Not stated",
-      "minFollowers": null,
-      "languages": [],
-      "published": null,
-      "firstSeen": "2026-11-11"
-    },
-    {
-      "id": "https://www.facebook.com/groups/738989703954691/posts/1847911089729208",
-      "title": "Hello, Creators!",
-      "description": "HELLO CREATORS!! We're currently looking for Personal Care and Lifestyle influencers for an upcoming collaboration with well-known brands in the space —",
-      "url": "https://www.facebook.com/groups/738989703954691/posts/1847911089729208",
-      "hostname": "facebook.com",
-      "source": "Facebook",
-      "niches": [
-        "Lifestyle"
-      ],
-      "platforms": [
-        "Any"
-      ],
-      "pay": "Not stated",
-      "minFollowers": null,
-      "languages": [],
-      "published": null,
-      "firstSeen": "2026-11-11"
-    },
-    {
-      "id": "https://www.instagram.com/reel/DfjnwoQsoh5",
-      "title": "Looking to collaborate with brands that align with my style, ...",
-      "description": "✨ Looking for paid collaborations with brands and social media agencies. If you're looking for a fashion, skincare & grooming creator for your next campaign",
-      "url": "https://www.instagram.com/reel/DfjnwoQsoh5",
-      "hostname": "instagram.com",
-      "source": "Instagram",
-      "niches": [
-        "Beauty",
-        "Fashion"
-      ],
-      "platforms": [
-        "Any"
-      ],
-      "pay": "Paid",
-      "minFollowers": null,
-      "languages": [],
-      "published": null,
-      "firstSeen": "2026-11-11"
-    },
-    {
-      "id": "https://www.instagram.com/reel/DfjRYmEPeIL",
-      "title": "Are you a content creator looking to work with brands and ...",
-      "description": "Barter collaborations are a great way to connect with brands, receive products, create engaging content, and build your influencer portfolio.",
-      "url": "https://www.instagram.com/reel/DfjRYmEPeIL",
+      "id": "https://www.instagram.com/p/DfpqvR6BZ_W",
+      "title": "jwellery (brand) 🌸💗 on Instagram: \"A very warm welcome to all the content creator, micro/nano influencers , bloggers and vloggers. You …\"",
+      "description": "jwellery (brand) 🌸💗 on Instagram: \"A very warm welcome to all the content creator, micro/nano influencers , bloggers and vloggers. You …\" A very warm welcome to all the content creator, micro/nano influencers , bloggers and vloggers. You are absolutely at the right place. We are here to provide collaboration opportunities for you to grow . For small creators and influencers its very difficult to",
+      "url": "https://www.instagram.com/p/DfpqvR6BZ_W",
       "hostname": "instagram.com",
       "source": "Instagram",
       "niches": [
         "General"
-      ],
-      "platforms": [
-        "Any"
-      ],
-      "pay": "Barter",
-      "minFollowers": null,
-      "languages": [],
-      "published": null,
-      "firstSeen": "2026-11-11"
-    },
-    {
-      "id": "https://www.facebook.com/hypdstore/videos/be-honest-how-many-times-have-you-considered-a-barter-collab-content-creator-inf/1404172541787746",
-      "title": "Hypd on Facebook: \"Be honest, how many times have you considered a barter collab?👀 ( content creator, influencer, barte…\"",
-      "description": "creator #collab #barter #contentcreator #fypppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppp Author: Hypd Posted: 2026-11-10T17:25:07+00:00 Reactions: 2 Comment count: 0 Hashtags: #creator, #collab, #barter, #contentcreator, #fypppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppp Privacy: Public [...] Hypd on Facebook: \"Be honest, how many times have you cons",
-      "url": "https://www.facebook.com/hypdstore/videos/be-honest-how-many-times-have-you-considered-a-barter-collab-content-creator-inf/1404172541787746",
-      "hostname": "facebook.com",
-      "source": "Facebook",
-      "niches": [
-        "General"
-      ],
-      "platforms": [
-        "Any"
-      ],
-      "pay": "Barter",
-      "minFollowers": null,
-      "languages": [],
-      "published": null,
-      "firstSeen": "2026-11-11"
-    },
-    {
-      "id": "https://www.instagram.com/reel/De13qpgR9X-",
-      "title": "ishika yadavalli | I choose creators for partnerships for brands",
-      "description": "Join our Creator Network and unlock opportunities to work with brands on paid campaigns that match your niche, all in 4 simple steps: Apply – Fill in your",
-      "url": "https://www.instagram.com/reel/De13qpgR9X-",
-      "hostname": "instagram.com",
-      "source": "Instagram",
-      "niches": [
-        "General"
-      ],
-      "platforms": [
-        "Any"
-      ],
-      "pay": "Paid",
-      "minFollowers": null,
-      "languages": [],
-      "published": null,
-      "firstSeen": "2026-11-11"
-    },
-    {
-      "id": "https://www.instagram.com/reel/DfhYvhCIwFR",
-      "title": "🔥 MAX MARVEL DOOMSDAY COLLECTION 🔥 💰 Earn ₹ ...",
-      "description": "Budget: Up to ₹40,000 (based on profile) Deliverables: 1 Reel + 4–5 Stories Want to apply? Comment “MAX” and I'll send you the registration form. ✨",
-      "url": "https://www.instagram.com/reel/DfhYvhCIwFR",
-      "hostname": "instagram.com",
-      "source": "Instagram",
-      "niches": [
-        "General"
-      ],
-      "platforms": [
-        "Instagram"
-      ],
-      "pay": "Paid",
-      "minFollowers": null,
-      "languages": [],
-      "published": null,
-      "firstSeen": "2026-11-11"
-    },
-    {
-      "id": "https://www.instagram.com/reel/Deyz3RNJK9d",
-      "title": "i have a feeling this maaay be fun 🧃 #instagram #creators ...",
-      "description": "So happy to hear such a genuine and authentic approach to influencing followers with product recommendations and brand promotions. Good on you! 20:80!",
-      "url": "https://www.instagram.com/reel/Deyz3RNJK9d",
-      "hostname": "instagram.com",
-      "source": "Instagram",
-      "niches": [
-        "General"
-      ],
-      "platforms": [
-        "Instagram"
-      ],
-      "pay": "Not stated",
-      "minFollowers": null,
-      "languages": [],
-      "published": null,
-      "firstSeen": "2026-11-11"
-    },
-    {
-      "id": "https://www.instagram.com/reel/DfjOHBgTuIZ",
-      "title": "Follow me @ugc_rumi Like and Comment in my recent reel ...",
-      "description": "Here's an exciting Jewellery Brand Collaboration Opportunity for all Small Instagram Creators! ✨ Commercial: ₹1000 No Minimum Followers Criteria",
-      "url": "https://www.instagram.com/reel/DfjOHBgTuIZ",
-      "hostname": "instagram.com",
-      "source": "Instagram",
-      "niches": [
-        "Fashion"
-      ],
-      "platforms": [
-        "Instagram"
-      ],
-      "pay": "Paid",
-      "minFollowers": 0,
-      "languages": [],
-      "published": null,
-      "firstSeen": "2026-11-11"
-    },
-    {
-      "id": "https://www.facebook.com/100007626425591/videos/12-million-interactions-in-the-last-30-days-no-paid-promotions-just-content-cons/1449637843165919",
-      "title": "1.2M Views in 30 Days: Waiting for Brand Collaboration ...",
-      "description": "A content creator, Rahar Gurawade, discusses his strategy for growth, stating that after achieving over 200,000 views in 30 days, it's time to ask brands for",
-      "url": "https://www.facebook.com/100007626425591/videos/12-million-interactions-in-the-last-30-days-no-paid-promotions-just-content-cons/1449637843165919",
-      "hostname": "facebook.com",
-      "source": "Facebook",
-      "niches": [
-        "General"
-      ],
-      "platforms": [
-        "Any"
-      ],
-      "pay": "Not stated",
-      "minFollowers": null,
-      "languages": [],
-      "published": null,
-      "firstSeen": "2026-11-11"
-    },
-    {
-      "id": "https://www.instagram.com/reel/DfkHoj1R4ri",
-      "title": "Welcome to my tech corner 💻✨",
-      "description": "And if you're a tech brand looking for a creator, my DMs are open. . tech ugc, tech ugc creator, ugc creator india, tech creator, tech content creator",
-      "url": "https://www.instagram.com/reel/DfkHoj1R4ri",
-      "hostname": "instagram.com",
-      "source": "Instagram",
-      "niches": [
-        "Tech"
-      ],
-      "platforms": [
-        "UGC"
-      ],
-      "pay": "Not stated",
-      "minFollowers": null,
-      "languages": [],
-      "published": null,
-      "firstSeen": "2026-11-11"
-    },
-    {
-      "id": "https://www.instagram.com/reel/DfjuMb_OyYN",
-      "title": "New iPhone 18 Pro Max incoming! 👀📱✨ Phone case ...",
-      "description": "✨ Tech creators, your next brand collab could be calling! From smartphone reviews and gadget unboxings to tech tips and the latest launches- if",
-      "url": "https://www.instagram.com/reel/DfjuMb_OyYN",
-      "hostname": "instagram.com",
-      "source": "Instagram",
-      "niches": [
-        "Tech"
-      ],
-      "platforms": [
-        "Any"
-      ],
-      "pay": "Not stated",
-      "minFollowers": null,
-      "languages": [],
-      "published": null,
-      "firstSeen": "2026-11-11"
-    },
-    {
-      "id": "https://www.instagram.com/reel/Dfj-NALv4x-",
-      "title": "COME, LET'S SHOOT A PAID BRAND COLLAB WITH ME ...",
-      "description": "This is the corner where I plan, shoot, and create content for brand collaborations. Here's what I use: Digitek ring light 🎙️ Digitek microphone Laptop",
-      "url": "https://www.instagram.com/reel/Dfj-NALv4x-",
-      "hostname": "instagram.com",
-      "source": "Instagram",
-      "niches": [
-        "General"
-      ],
-      "platforms": [
-        "Any"
-      ],
-      "pay": "Paid",
-      "minFollowers": null,
-      "languages": [],
-      "published": null,
-      "firstSeen": "2026-11-11"
-    },
-    {
-      "id": "https://www.myntra.com/studio/feed",
-      "title": "Myntra Studio | Influencer Platform Online",
-      "description": "Contact Us FAQ T&C Terms Of Use Track Orders Shipping Cancellation Returns Privacy policy Grievance Redressal FSSAI Food Safety Connect app. USEFUL LINKS.",
-      "url": "https://www.myntra.com/studio/feed",
-      "hostname": "myntra.com",
-      "source": "Website",
-      "niches": [
-        "Food"
-      ],
-      "platforms": [
-        "Any"
-      ],
-      "pay": "Not stated",
-      "minFollowers": null,
-      "languages": [],
-      "published": null,
-      "firstSeen": "2026-11-11"
-    },
-    {
-      "id": "https://www.instagram.com/reel/DfoRvxwhHBv",
-      "title": "Creator collab post on Instagram",
-      "description": "pinjamamanahid._'s profile picture Video by Pinjam Amanah on November 11, 2026. May be a meme of text. pinjamamanahid._'s profile picture pinjamamanahid._'s profile picture No comments yet. Video by Pinjam Amanah on November 17, 2026. May be an image of text. Video by Pinjam Amanah on November 17, 2026. May be an image of text. Photo by Pinjam Amanah on November 13, 2026. May be an image of wafer",
-      "url": "https://www.instagram.com/reel/DfoRvxwhHBv",
-      "hostname": "instagram.com",
-      "source": "Instagram",
-      "niches": [
-        "General"
-      ],
-      "platforms": [
-        "Instagram"
-      ],
-      "pay": "Not stated",
-      "minFollowers": null,
-      "languages": [],
-      "published": "2026-11-11",
-      "firstSeen": "2026-11-18"
-    },
-    {
-      "id": "https://www.instagram.com/reel/DfhvQxMOQCb",
-      "title": "New iPhone 18 Pro Max incoming! 👀📱✨ Phone case ...",
-      "description": "Phone case brands, this is your chance to get featured! Let's create some exciting tech content together. DM for collaboration! Keywords: Tech Creator, Tech",
-      "url": "https://www.instagram.com/reel/DfhvQxMOQCb",
-      "hostname": "instagram.com",
-      "source": "Instagram",
-      "niches": [
-        "Tech"
-      ],
-      "platforms": [
-        "Any"
-      ],
-      "pay": "Not stated",
-      "minFollowers": null,
-      "languages": [],
-      "published": null,
-      "firstSeen": "2026-11-11"
-    },
-    {
-      "id": "https://www.instagram.com/p/DfjNpaDl6Ey",
-      "title": "Micro-influencers are reshaping festival advertising In a ...",
-      "description": "In a recent article, The New Indian Express highlighted how businesses in Tiruchy are increasingly turning to micro and nano-influencers to attract festive",
-      "url": "https://www.instagram.com/p/DfjNpaDl6Ey",
-      "hostname": "instagram.com",
-      "source": "Instagram",
-      "niches": [
-        "General"
-      ],
-      "platforms": [
-        "Any"
-      ],
-      "pay": "Not stated",
-      "minFollowers": null,
-      "languages": [],
-      "published": null,
-      "firstSeen": "2026-11-11"
-    },
-    {
-      "id": "https://www.instagram.com/p/Dfgu6qxBwDK",
-      "title": "SHARING AN OPPORTUNITY! Hey fellow creators! 🥰 I came ...",
-      "description": "No minimum follower-count criteria! Interested in getting the form link? 1. Follow my account. 2. DM me this post. 3. I'll send you the form link! Let's grow",
-      "url": "https://www.instagram.com/p/Dfgu6qxBwDK",
-      "hostname": "instagram.com",
-      "source": "Instagram",
-      "niches": [
-        "General"
-      ],
-      "platforms": [
-        "Any"
-      ],
-      "pay": "Not stated",
-      "minFollowers": 0,
-      "languages": [],
-      "published": null,
-      "firstSeen": "2026-11-11"
-    },
-    {
-      "id": "https://www.instagram.com/reel/DfohLvANR_z",
-      "title": "Rashmi Sharma on Instagram: \"Brand collaborations, open for collaborations, Instagram creator, fashion influencer, lifestyle crea…\"",
-      "description": "Rashmi Sharma on Instagram: \"Brand collaborations, open for collaborations, Instagram creator, fashion influencer, lifestyle crea…\" Brand collaborations, open for collaborations, Instagram creator, fashion influencer, lifestyle creator, Indian content creator, micro influencer India, influencer marketing, brand partnerships, paid collaborations, barter collaborations, fashion collaborations, beaut",
-      "url": "https://www.instagram.com/reel/DfohLvANR_z",
-      "hostname": "instagram.com",
-      "source": "Instagram",
-      "niches": [
-        "Fashion",
-        "Lifestyle"
       ],
       "platforms": [
         "Instagram"
@@ -9539,8 +9693,8 @@
       "pay": "Paid + barter",
       "minFollowers": null,
       "languages": [],
-      "published": "2026-11-11",
-      "firstSeen": "2026-12-11"
+      "published": "2026-11-12",
+      "firstSeen": "2026-12-12"
     }
   ]
 }
